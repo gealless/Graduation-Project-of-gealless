@@ -111,7 +111,10 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 score = (projected_finish > records[t.task_id]['deadline_s'],
                          energy*(PRICE[site]+CARBON[site]), projected_finish, site, parts)
                 candidates.append((score, site, parts, gpu, predicted))
-        for candidate in sorted(candidates):
+        ordered = sorted(candidates)
+        if controller is not None and ordered and hasattr(controller,'select_candidate'):
+            return controller.select_candidate(t,now,ordered,view(now,exclude=t.task_id))
+        for candidate in ordered:
             if controller is None or controller.allow_start(t, now, candidate, view(now, exclude=t.task_id)):
                 return candidate
         return None

@@ -1,5 +1,10 @@
 # 实验工程
 
+第 5 章零反送电对照用 `python heldout_control.py --burst <BurstGPT_1.csv>`，
+绘图用 `python plot_heldout_control.py <运行目录>`。输入可使用历史 PPO0509
+目录现有副本，运行协议记录其 SHA-256。对照设置及结果见
+[第 5 章零反送电对照](reports/第5章零反送电对照.md)。
+
 第 5 章公开轨迹闭环开发验证使用 `python queue_control_pilot.py`，
 绘图使用 `python plot_queue_control.py <运行目录>`。运行包含两个按到达密度选取的
 开发片段、30 分钟响应、240 分钟恢复和 30 分钟收尾。四种方法共享原始到达、

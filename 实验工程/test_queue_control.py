@@ -8,6 +8,19 @@ from src.queue_control import QueueControl, TEMP_LIMIT, solve
 
 
 class QueueControlTest(unittest.TestCase):
+    def test_zero_export_limits_forecast_and_realized_discharge(self):
+        load = np.full(5,.14)
+        plan, _, _ = solve(load,np.ones(5),np.ones(5,dtype=bool),
+                           24.,1.2,29.,0.,1.2,False,no_export=True)
+        self.assertIsNotNone(plan)
+        self.assertTrue(np.all(load+plan[0]+plan[1]-plan[2]>=-1e-9))
+        controller = QueueControl(0,300,'local',(2,),24.,1.2,no_export=True,
+                                  response_minutes=5,recovery_minutes=0)
+        controller.actions = [(0.,0.,.5,0,0.,'test')]
+        controller.observe(60)
+        self.assertAlmostEqual(controller.logs[0]['grid_kw'],0.)
+        self.assertAlmostEqual(controller.soc[0],1.2-.14/(.94*60))
+
     def test_same_gpu_capacity_different_thermal_and_storage_state(self):
         load = np.full(30,.64)
         cap = np.full(30,.65)

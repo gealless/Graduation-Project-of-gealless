@@ -30,12 +30,17 @@ def matrices(n):
 
 
 def solve(load, caps, responding, temperature, soc, ambient, margin, target_soc,
-          restore=True, time_limit=.15, hard_cap=False):
+          restore=True, time_limit=.15, hard_cap=False, no_export=False):
     n = len(load)
     equal,grid,peak = matrices(n)
     recovery = ~responding
     upper = sparse.vstack([grid,peak[recovery]],format='csr')
     upper_rhs = np.r_[caps-load,-load[recovery]]
+    if no_export:
+        draw = sparse.hstack([sparse.eye(n),sparse.eye(n),-sparse.eye(n),
+                              sparse.csr_matrix((n,3*n+1))],format='csr')
+        upper = sparse.vstack([upper,-draw],format='csr')
+        upper_rhs = np.r_[upper_rhs,load]
     temp_rhs = .02*(ambient+margin)+.05*load
     temp_rhs[0] += .98*temperature
     energy_rhs = np.zeros(n)
@@ -90,14 +95,14 @@ class QueueControl:
 
     def __init__(self,start,end,method,capacity,temperature,soc,mismatch=0.,
                  force_timeout=False,response_minutes=30,recovery_minutes=240,
-                 estimate_duration=None):
+                 estimate_duration=None,no_export=False,candidate_allowance_kw=0.):
         self.start, self.end = start,end
         self.control_end = start+(response_minutes+recovery_minutes)*60
         self.response_end = start+response_minutes*60
         self.capacity = capacity
         self.idle_kw = np.asarray(capacity)*IDLE_GPU_KW
         self.method = method
-        self.joint = method in ('joint','no_recovery','joint_nominal')
+        self.joint = method in ('joint','no_recovery','joint_nominal','mpc','ppo')
         self.restore = method!='no_recovery'
         self.margin = 0. if method=='joint_nominal' else 2.
         self.temperature = np.full(len(capacity),temperature,dtype=float)
@@ -106,6 +111,8 @@ class QueueControl:
         self.mismatch = mismatch
         self.force_timeout = force_timeout
         self.estimate_duration = estimate_duration
+        self.no_export = no_export
+        self.candidate_allowance_kw = candidate_allowance_kw
         self.active = {}
         self.actual = self.idle_kw.copy()*0
         self.last = start
@@ -139,6 +146,9 @@ class QueueControl:
         ambient = AMBIENT+(self.mismatch if 600<=clock-self.start<2400 else 0.)
         for site,(cool,ch,dis,status,elapsed,source) in enumerate(self.actions):
             it = self.idle_kw[site]+self.actual[site]
+            requested_dis = dis
+            if self.no_export:
+                dis = min(dis,it+cool+ch)
             self.temperature[site] = .98*self.temperature[site]+.02*ambient+.05*it-.12*cool
             self.soc[site] += (ETA*ch-dis/ETA)/60
             grid = it+cool+ch-dis
@@ -146,6 +156,7 @@ class QueueControl:
                 it_kw=it,cooling_kw=cool,charge_kw=ch,discharge_kw=dis,grid_kw=grid,
                 cap_kw=cap[0],responding=responds[0],shortfall_kw=max(0.,grid-cap[0]),
                 temperature_c=self.temperature[site],soc_kwh=self.soc[site],
+                clipped_discharge_kw=requested_dis-dis,
                 solve_s=elapsed,solver_status=status,source=source))
         self.actual.fill(0)
         if now==self.control_end:
@@ -170,6 +181,7 @@ class QueueControl:
             return True
         feasible,blocking,starts = self._calendar(now,view)
         status,elapsed,gap = -1,0.,None
+        self.last_projected_energy = float('inf')
         reason = 'deadline_calendar'
         clock = int(now//60)*60
         n = (self.control_end-clock)//60
@@ -177,6 +189,8 @@ class QueueControl:
             self._advance(now)
             load = self._project(now,view[1],starts,n)
             caps, responding = self.caps(clock,n)
+            caps = caps + responding*self.candidate_allowance_kw
+            projected_energy = 0.
             # Mid-minute launches must also fit the cooling and battery actions
             # already issued at the start of this minute.
             sites = range(len(self.capacity))
@@ -184,6 +198,9 @@ class QueueControl:
             for index in sites:
                 if now>clock:
                     cool,ch,dis,*_ = self.actions[index]
+                    if self.no_export:
+                        dis = min(dis,load[index,0]+cool+ch)
+                    projected_energy += (load[index,0]+cool+ch-dis)/60
                     predicted_temp = (.98*self.temperature[index]+.02*(AMBIENT+self.margin)
                                       +.05*load[index,0]-.12*cool)
                     predicted_soc = self.soc[index]+(ETA*ch-dis/ETA)/60
@@ -202,17 +219,19 @@ class QueueControl:
                     offset = 0
                 plan,status,seconds = solve(load[index,offset:],caps[offset:],responding[offset:],
                     predicted_temp,predicted_soc,AMBIENT,self.margin,self.target_soc,self.restore,
-                    hard_cap=True)
+                    hard_cap=True,no_export=self.no_export)
                 elapsed += seconds
                 if plan is None:
                     feasible,reason = False,'solver_no_valid_plan'
                     break
                 gap = max(gap,float(plan[-1].max()))
+                projected_energy += (load[index,offset:]+plan[0]+plan[1]-plan[2]).sum()/60
                 if gap>1e-7:
                     feasible,reason = False,'projected_power_shortfall'
                     break
             if feasible:
                 reason = 'feasible'
+            self.last_projected_energy = projected_energy if feasible else float('inf')
         self.candidates.append(dict(task_id=task.task_id,time_s=now,action=action,site=site,
             feasible=feasible,reason=reason,blocking_task=blocking,solve_s=elapsed,
             solver_status=status,projected_gap_kw=gap))
@@ -249,7 +268,8 @@ class QueueControl:
             injected = self.force_timeout and now==self.start+600 and site==0
             plan,status,elapsed = solve(profile,caps,responding,self.temperature[site],
                 self.soc[site],AMBIENT,self.margin,self.target_soc,
-                self.restore or now>=self.control_end,time_limit=0. if injected else .15)
+                self.restore or now>=self.control_end,time_limit=0. if injected else .15,
+                no_export=self.no_export)
             if plan is None:
                 action = fallback(profile[0],caps[0],self.temperature[site],self.soc[site],
                                   AMBIENT+self.margin,responding[0],self.target_soc)

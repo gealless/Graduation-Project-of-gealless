@@ -33,16 +33,18 @@ def windows(events):
     return tasks,{'ordinary':ordinary[(len(ordinary)-1)//2][1],'congested':dense}
 
 
-def experiment(tasks, estimates, start, method, scenario, force=False):
-    end = start+300*60
+def experiment(tasks, estimates, start, method, scenario, force=False, *,
+               controller_type=QueueControl, controller_options=None, response=30, recovery=240):
+    end = start+(response+recovery+30)*60
     capacity = (2,2,2)
     temperature,soc,mismatch = INITIAL[scenario]
     groups,classes = estimates
     def duration_estimate(task,parts):
         duration = groups.get(task.group,classes[task.batch])[1]
         return duration if parts==1 else duration/1.55+2
-    control = QueueControl(start,end,method,capacity,temperature,soc,mismatch,force,
-                           estimate_duration=duration_estimate)
+    control = controller_type(start,end,method,capacity,temperature,soc,mismatch,force,
+                              response_minutes=response,recovery_minutes=recovery,
+                              estimate_duration=duration_estimate,**(controller_options or {}))
     records,obligations = replay(tasks,estimates,start,end,True,True,1800,.55,2,
         capacity,inference_reserve=int(method=='fixed_reserve'),
         admission_check=method=='local',controller=control)
