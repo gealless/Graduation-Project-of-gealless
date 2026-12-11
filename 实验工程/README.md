@@ -1,5 +1,11 @@
 # 实验工程
 
+离散闭环验证用 `python closed_loop_pilot.py`，绘图用
+`python plot_closed_loop.py <运行目录>`，测试用
+`python -m unittest test_discrete_control`。MILP 枚举整数分钟的非抢占启动时刻，
+滚动模式每分钟重求解并只执行第一步。该版本是两个合成任务的机制验证，
+响应和恢复窗口固定，模型失配用环境温度偏差注入。真实任务接口联调和能力反馈仍待完成。
+
 第三点有限窗口能力反例用 `python capability_pilot.py` 运行，
 验收用 `python -m unittest test_capability`。该版本使用单站可分工作量 LP，
 联合期限、热状态、SOC、响应功率和终端恢复条件。参数经过反例探索后固定，

@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "id": "candidate",
+      "slots": 2,
+      "duration": 23,
+      "release": 0,
+      "deadline": 30
+    },
+    {
+      "id": "existing",
+      "slots": 1,
+      "duration": 30,
+      "release": 0,
+      "deadline": 90
+    }
+  ],
+  "horizon_minutes": 120,
+  "response_minutes": 30,
+  "initial_temperature_c": 24,
+  "initial_soc_kwh": 1.2,
+  "disturbance": "Ambient +2 C at minutes 30\u9225?9; controller forecast remains 29 C",
+  "evidence": "Synthetic mechanism experiment; not independent validation"
+}
