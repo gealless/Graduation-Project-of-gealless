@@ -1,5 +1,16 @@
 # 实验工程
 
+第 5 章公开轨迹闭环开发验证使用 `python queue_control_pilot.py`，
+绘图使用 `python plot_queue_control.py <运行目录>`。运行包含两个按到达密度选取的
+开发片段、30 分钟响应、240 分钟恢复和 30 分钟收尾。四种方法共享原始到达、
+训练段时长估计和物理模型。联合能力检查用 EDF 构造非抢占任务日历，再对
+预计逐站 IT 轨迹求解热与储能约束。任何时刻的候选决策都只读取已观察状态与
+条件时长估计。各工况输出 `tasks.csv`、`obligations.csv`、`control.csv`、
+`candidates.csv` 和 `planning.csv`，运行根目录保存输入哈希、配对表及汇总。
+验证入口为 `python -m unittest discover -v` 和
+`python verify_queue_control.py <运行目录>`。
+结果和证据边界见[第 5 章队列闭环验证](reports/第5章队列闭环验证.md)。
+
 离散闭环验证用 `python closed_loop_pilot.py`，绘图用
 `python plot_closed_loop.py <运行目录>`，测试用
 `python -m unittest test_discrete_control`。MILP 枚举整数分钟的非抢占启动时刻，

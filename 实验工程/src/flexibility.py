@@ -21,7 +21,7 @@ MODES = {'neither': (False, False), 'delay_only': (True, False),
          'split_only': (False, True), 'both': (True, True)}
 
 
-def deadline_calendar(capacity, reserve, busy, jobs, now):
+def deadline_calendar(capacity, reserve, busy, jobs, now, schedule=None):
     """Find an EDF, non-preemptive witness using estimated release times.
 
     busy contains (site, slots, estimated_release). jobs contains
@@ -42,8 +42,10 @@ def deadline_calendar(capacity, reserve, busy, jobs, now):
                     break
         if not candidates:
             return False,identity
-        finish,site,_=min(candidates)
+        finish,site,start=min(candidates)
         planned.append((site,slots,finish))
+        if schedule is not None:
+            schedule.append((identity,site,slots,start,finish))
     return True,''
 
 
@@ -71,7 +73,7 @@ def fit_estimates(tasks):
 
 
 def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead,
-           capacity=CAPACITY, inference_reserve=0, admission_check=False):
+           capacity=CAPACITY, inference_reserve=0, admission_check=False, controller=None):
     if inference_reserve < 0 or inference_reserve > min(capacity):
         raise ValueError('Reserve must be between zero and per-site capacity')
     groups, classes = estimates
@@ -81,6 +83,9 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
         heapq.heappush(queue, (t.submit, 2, t.task_id))
     for timestamp in range(start, end+1, 900):
         heapq.heappush(queue, (timestamp, 3, ''))
+    if controller is not None:
+        for timestamp in range(start, end+1, 60):
+            heapq.heappush(queue, (timestamp, 4, ''))
     available = list(capacity)
     pending, running, records, snapshots = {}, {}, {}, []
 
@@ -106,10 +111,13 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 score = (projected_finish > records[t.task_id]['deadline_s'],
                          energy*(PRICE[site]+CARBON[site]), projected_finish, site, parts)
                 candidates.append((score, site, parts, gpu, predicted))
-        return min(candidates) if candidates else None
+        for candidate in sorted(candidates):
+            if controller is None or controller.allow_start(t, now, candidate, view(now, exclude=t.task_id)):
+                return candidate
+        return None
 
-    def admission(t,now):
-        busy=[]
+    def view(now, exclude=None):
+        busy, live = [], []
         for identity,(site,gpu) in running.items():
             row=records[identity]
             duration=estimate(tasks[identity])[1]
@@ -117,9 +125,17 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 duration=duration/(1+gain)+overhead
             release=max(now+1,row['start_s']+duration)
             busy.append((site,gpu,release))
-        jobs=[(job.task_id,job.gpus,estimate(job)[1],records[job.task_id]['deadline_s'])
-              for job in [*pending.values(),t]]
-        return deadline_calendar(capacity,inference_reserve,busy,jobs,now)[0]
+            live.append((identity,site,gpu,now,release))
+        waiting=[(job.task_id,job.gpus,estimate(job)[1],records[job.task_id]['deadline_s'])
+                 for job in pending.values() if job.task_id!=exclude]
+        return busy,live,waiting
+
+    def admission(t,now):
+        busy,live,waiting=view(now)
+        candidate=(t.task_id,t.gpus,estimate(t)[1],records[t.task_id]['deadline_s'])
+        if controller is not None and controller.joint:
+            return controller.allow_admission(t,now,(busy,live,[*waiting,candidate]))
+        return deadline_calendar(capacity,inference_reserve,busy,[*waiting,candidate],now)[0]
 
     def launch(t, now, candidate):
         _, site, parts, gpu, predicted = candidate
@@ -133,10 +149,12 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                    estimated_service_s=predicted, status='running',
                    split_overhead_s=overhead if parts == 2 else 0.)
         heapq.heappush(queue, (now+duration, 0, t.task_id))
+        if controller is not None:
+            controller.launched(t.task_id,site,gpu,now)
 
     while queue and queue[0][0] <= end:
         now = queue[0][0]
-        arrivals, snapshot = [], False
+        arrivals, snapshot, tick = [], False, False
         while queue and queue[0][0] == now:
             _, event, task_id = heapq.heappop(queue)
             if event == 0:
@@ -144,14 +162,21 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 available[site] += gpu
                 row = records[task_id]
                 row.update(finish_s=now, status='on_time' if now <= row['deadline_s'] else 'late')
+                if controller is not None:
+                    controller.completed(task_id,now)
             elif event == 1:
                 if task_id in pending:
                     del pending[task_id]
                     records[task_id]['status'] = 'expired'
             elif event == 2:
                 arrivals.append(tasks[task_id])
-            else:
+            elif event == 3:
                 snapshot = True
+            else:
+                tick = True
+
+        if tick:
+            controller.observe(now)
 
         # Immediate inference gets first access at a tied timestamp.
         for t in sorted(arrivals, key=lambda t: (t.batch, t.task_id)):
@@ -162,7 +187,7 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 images=t.images, estimated_service_s=None, split_overhead_s=0.,
                 reserve_blocked_events=0, admission_rejected=False, status='rejected')
             if t.batch and delay:
-                if admission_check and not admission(t,now):
+                if (admission_check or (controller is not None and controller.joint)) and not admission(t,now):
                     records[t.task_id]['admission_rejected']=True
                     continue
                 records[t.task_id].update(accept_s=now, status='waiting')
@@ -180,6 +205,9 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 del pending[t.task_id]
             elif any(free>=t.gpus and free-t.gpus<inference_reserve for free in available):
                 records[t.task_id]['reserve_blocked_events'] += 1
+
+        if tick and now<end:
+            controller.act(now,view(now))
 
         if snapshot:
             for task_id in sorted(pending.keys() | running.keys()):
