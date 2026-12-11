@@ -1,5 +1,7 @@
 # 实验工程
 
+[2026-12-11 阶段总结](reports/阶段总结_2026-12-11.md)汇总三章进度、实验基线与下一轮对照。
+
 第 5 章零反送电对照用 `python heldout_control.py --burst <BurstGPT_1.csv>`，
 绘图用 `python plot_heldout_control.py <运行目录>`。输入可使用历史 PPO0509
 目录现有副本，运行协议记录其 SHA-256。对照设置及结果见
