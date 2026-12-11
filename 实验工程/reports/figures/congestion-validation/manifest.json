@@ -1,0 +1,166 @@
+{
+  "profile": "congestion-validation",
+  "days": [
+    14,
+    18
+  ],
+  "training_days": [
+    0,
+    14
+  ],
+  "scope": "Previously designated validation days; not a new independent test set",
+  "observation_end_s": 1558800,
+  "batch_sla_s": 1800,
+  "inference_sla_s": 90,
+  "gain": 0.55,
+  "overhead_s": 2,
+  "capacity_per_site": [
+    2,
+    3,
+    4
+  ],
+  "arrivals_per_case": 5526,
+  "cases": 12,
+  "source": {
+    "sha256": {
+      "data\\raw\\gentd.csv": "263fb88f1095f62d360cf89ded8cfc24fa2c5d111c1b16e7aaa9ccbfc4b37d78",
+      "data\\derived\\ali_join_pilot_5000.csv": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81"
+    },
+    "split_days": {
+      "train": [
+        0,
+        14
+      ],
+      "validation": [
+        14,
+        18
+      ],
+      "test": [
+        18,
+        23
+      ]
+    },
+    "source_rows": {
+      "inference": 26823,
+      "batch": 5000
+    },
+    "inference_success_with_duration": 26392,
+    "batch_eligible_rows": 4458,
+    "batch_unique_eligible_jobs": 4350,
+    "counts_by_day": {
+      "0": {
+        "batch": 144,
+        "inference": 106
+      },
+      "1": {
+        "batch": 176,
+        "inference": 95
+      },
+      "2": {
+        "batch": 168,
+        "inference": 111
+      },
+      "3": {
+        "batch": 129,
+        "inference": 64
+      },
+      "4": {
+        "batch": 117,
+        "inference": 749
+      },
+      "5": {
+        "batch": 160,
+        "inference": 1415
+      },
+      "6": {
+        "batch": 129,
+        "inference": 1464
+      },
+      "7": {
+        "batch": 112,
+        "inference": 1380
+      },
+      "8": {
+        "batch": 135,
+        "inference": 109
+      },
+      "9": {
+        "batch": 114,
+        "inference": 1495
+      },
+      "10": {
+        "batch": 125,
+        "inference": 1582
+      },
+      "11": {
+        "batch": 109,
+        "inference": 1582
+      },
+      "12": {
+        "batch": 107,
+        "inference": 1591
+      },
+      "13": {
+        "batch": 106,
+        "inference": 1885
+      },
+      "14": {
+        "batch": 130,
+        "inference": 303
+      },
+      "15": {
+        "batch": 148,
+        "inference": 284
+      },
+      "16": {
+        "batch": 138,
+        "inference": 1789
+      },
+      "17": {
+        "batch": 107,
+        "inference": 2627
+      },
+      "18": {
+        "batch": 105,
+        "inference": 2259
+      },
+      "19": {
+        "batch": 147,
+        "inference": 2466
+      },
+      "20": {
+        "batch": 149,
+        "inference": 2145
+      },
+      "21": {
+        "batch": 152,
+        "inference": 554
+      },
+      "22": {
+        "batch": 160,
+        "inference": 264
+      }
+    },
+    "scenario": {
+      "gpu_per_site": 4,
+      "sites": 3,
+      "batch_deadline_s": 600,
+      "inference_deadline_s": 90,
+      "price_per_kwh": [
+        0.15,
+        0.21,
+        0.18
+      ],
+      "carbon_kg_per_kwh": [
+        0.24,
+        0.12,
+        0.3
+      ]
+    }
+  },
+  "sha256": {
+    "congestion_pilot.py": "1cef1690d58ed28a9dbe2b6a3f1a4c4d3ec412dcd803710c50acd26fcb756db8",
+    "flexibility.py": "6a1eb9401b818a290208816fe88367f8f15eef43cbff53c2045d9f67f1304122",
+    "dispatch.py": "92c059d451d29a74dc286f81eb079a3591f194e795c585c8ce03da0cdcc4aa17"
+  }
+}

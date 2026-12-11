@@ -1,5 +1,10 @@
 # 实验工程
 
+拥塞验证入口为 `python congestion_pilot.py --data-root <含 data 的实验工程目录>`，
+结果绘图用 `python plot_congestion.py <运行目录>`。容量扫描采用已有验证日 14–17，
+保持任务数量与秒级到达不变，仅改变每站 GPU 槽位数。归档结果位于
+`reports/figures/congestion-validation`。
+
 ## 图表与真实到达先导
 
 ### 第 4 章柔性机制实验

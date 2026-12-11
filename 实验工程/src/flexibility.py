@@ -44,7 +44,8 @@ def fit_estimates(tasks):
             {key: tuple(np.quantile(values,[.5,.9])) for key, values in classes.items()})
 
 
-def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead):
+def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead,
+           capacity=CAPACITY):
     groups, classes = estimates
     tasks = {t.task_id: t for t in tasks}
     queue = []
@@ -52,7 +53,7 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
         heapq.heappush(queue, (t.submit, 2, t.task_id))
     for timestamp in range(start, end+1, 900):
         heapq.heappush(queue, (timestamp, 3, ''))
-    available = list(CAPACITY)
+    available = list(capacity)
     pending, running, records, snapshots = {}, {}, {}, []
 
     def estimate(t):
@@ -144,7 +145,8 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                         tail = tail/(1+gain)+overhead
                     remaining = max(1.,tail-(now-row['start_s']))
                 snapshots.append(dict(time_s=now, task_id=task_id, state=row['status'],
-                    site=row['site'], eligible_site_mask=(1 << row['site']) if active else 7,
+                    site=row['site'], eligible_site_mask=(1 << row['site']) if active else sum(
+                        1 << site for site,slots in enumerate(capacity) if slots>=t.gpus),
                     deadline_s=row['deadline_s'], overdue=now>=row['deadline_s'],
                     batch=t.batch, gpu_slots=gpu, remaining_service_est_s=remaining,
                     remaining_gpu_s=gpu*remaining))
@@ -153,10 +155,10 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
         'batch','gpu_slots','remaining_service_est_s','remaining_gpu_s'])
 
 
-def power_and_accounting(tasks, start, end):
+def power_and_accounting(tasks, start, end, capacity=CAPACITY):
     """Integrate task occupancy exactly, including fractional seconds across minutes."""
     minutes = (end-start)//60
-    shape = (len(CAPACITY), minutes, 2)
+    shape = (len(capacity), minutes, 2)
     energy = np.zeros(shape)
     by_class = {False: np.zeros(shape), True: np.zeros(shape)}
     tasks = tasks.copy()
@@ -178,10 +180,10 @@ def power_and_accounting(tasks, start, end):
             energy[site,minute] += components
             by_class[row.batch][site,minute] += components
     assert np.isclose(energy.sum(), tasks.kwh.sum(), rtol=1e-10, atol=1e-10)
-    assert np.all(energy[:,:,0]*60 <= np.array(CAPACITY)[:,None]*ACTIVE_INCREMENT_KW+1e-10)
-    frame = pd.DataFrame(dict(site=np.repeat(np.arange(len(CAPACITY)),minutes),
-        minute_start_s=np.tile(np.arange(start,end,60),len(CAPACITY)),
-        idle_kw=np.repeat(np.array(CAPACITY)*IDLE_GPU_KW,minutes),
+    assert np.all(energy[:,:,0]*60 <= np.array(capacity)[:,None]*ACTIVE_INCREMENT_KW+1e-10)
+    frame = pd.DataFrame(dict(site=np.repeat(np.arange(len(capacity)),minutes),
+        minute_start_s=np.tile(np.arange(start,end,60),len(capacity)),
+        idle_kw=np.repeat(np.array(capacity)*IDLE_GPU_KW,minutes),
         gpu_increment_kw=energy[:,:,0].ravel()*60, task_aux_kw=energy[:,:,1].ravel()*60,
         inference_increment_kw=by_class[False].sum(axis=2).ravel()*60,
         batch_increment_kw=by_class[True].sum(axis=2).ravel()*60))
