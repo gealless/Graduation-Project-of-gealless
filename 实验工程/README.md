@@ -1,5 +1,10 @@
 # 实验工程
 
+固定推理容量预留对照使用 `python congestion_pilot.py --reserve-study --data-root <数据目录>`。
+按每站 0、1、2 个槽位预留，记录批任务被预留阻挡的事件数和最终到期状态。
+绘图入口仍为 `plot_congestion.py`。预留只约束启动，批任务进入队列即视为接纳，
+因此到期未启动会作为已接纳义务违约计量。
+
 拥塞验证入口为 `python congestion_pilot.py --data-root <含 data 的实验工程目录>`，
 结果绘图用 `python plot_congestion.py <运行目录>`。容量扫描采用已有验证日 14–17，
 保持任务数量与秒级到达不变，仅改变每站 GPU 槽位数。归档结果位于

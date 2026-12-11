@@ -4,6 +4,15 @@ from src.flexibility import Task, power_and_accounting, replay
 
 
 class FlexibilityTest(unittest.TestCase):
+    def test_reserve_preserves_inference_but_expires_oversized_batch(self):
+        tasks=[Task(0,20,2,1,True,'batch'),Task(1,10,1,1,False,'infer')]
+        rows,_=replay(tasks,({}, {True:(20,20),False:(10,10)}),
+                      0,120,True,False,60,.55,2,(2,2,2),1)
+        rows=rows.set_index('task_id')
+        self.assertEqual(rows.loc['batch','status'],'expired')
+        self.assertGreater(rows.loc['batch','reserve_blocked_events'],0)
+        self.assertEqual(rows.loc['infer','status'],'on_time')
+
     def test_release_priority_expiry_and_exact_deadline(self):
         tasks = [Task(0, 60, 2, 1, True, f'b{i}') for i in range(6)]
         tasks += [Task(1, 20, 1, 1, True, 'expired'),

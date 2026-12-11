@@ -45,7 +45,9 @@ def fit_estimates(tasks):
 
 
 def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead,
-           capacity=CAPACITY):
+           capacity=CAPACITY, inference_reserve=0):
+    if inference_reserve < 0 or inference_reserve > min(capacity):
+        raise ValueError('Reserve must be between zero and per-site capacity')
     groups, classes = estimates
     tasks = {t.task_id: t for t in tasks}
     queue = []
@@ -66,6 +68,8 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
             for parts in ((1, 2) if can_split else (1,)):
                 gpu = t.gpus * parts
                 if gpu > free:
+                    continue
+                if t.batch and free-gpu < inference_reserve:
                     continue
                 predicted, risk = estimate(t)
                 if parts == 2:
@@ -116,7 +120,8 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
             records[t.task_id] = dict(task_id=t.task_id, block=int(now//DAY), batch=t.batch,
                 submit_s=now, accept_s=None, start_s=None, finish_s=None, deadline_s=deadline,
                 site=None, parts=None, gpu_slots=None, requested_gpu_slots=t.gpus,
-                images=t.images, estimated_service_s=None, split_overhead_s=0., status='rejected')
+                images=t.images, estimated_service_s=None, split_overhead_s=0.,
+                reserve_blocked_events=0, status='rejected')
             if t.batch and delay:
                 records[t.task_id].update(accept_s=now, status='waiting')
                 pending[t.task_id] = t
@@ -131,6 +136,8 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
             if candidate is not None:
                 launch(t, now, candidate)
                 del pending[t.task_id]
+            elif any(free>=t.gpus and free-t.gpus<inference_reserve for free in available):
+                records[t.task_id]['reserve_blocked_events'] += 1
 
         if snapshot:
             for task_id in sorted(pending.keys() | running.keys()):

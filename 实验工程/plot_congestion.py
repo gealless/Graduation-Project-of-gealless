@@ -16,8 +16,11 @@ def main():
                          'axes.spines.top':False,'axes.spines.right':False})
     fig,axes=plt.subplots(1,2,figsize=(8,3.4),layout='constrained')
     for ax,batch in zip(axes,(False,True)):
-        for mode,label,color in [('neither','Immediate admission','#006c85'),
-                                  ('delay_only','Batch queue','#ac532a')]:
+        modes=([('queue','No reserve','#006c85'),('reserve_1','Reserve 1 slot','#ac532a'),
+                ('reserve_2','Reserve 2 slots','#5c577c')]
+               if 'reserve_1' in set(data['mode']) else
+               [('neither','Immediate admission','#006c85'),('delay_only','Batch queue','#ac532a')])
+        for mode,label,color in modes:
             rows=data[data.batch.eq(batch)&data['mode'].eq(mode)]
             ax.plot(rows.gpu_per_site,rows.on_time_pct,'o-',label=label,color=color)
         ax.set(xlabel='GPU slots per site',ylabel='On-time arrivals (%)',xticks=[2,3,4])
