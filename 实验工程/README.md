@@ -1,0 +1,45 @@
+# 实验工程
+
+## 图表与真实到达先导
+
+使用 Python 3.9、Matplotlib 3.9.4、Pandas 2.3.3、NumPy 2.0.2、PyTorch 2.8 CPU 和 SciPy。输入数据存放于 `data/raw`。GenTD26 请求表可通过 [固定 Git blob](https://api.github.com/repos/alibaba/clusterdata/git/blobs/db8d3cfaea62e7086aff40e98ab6446619d9e5ce) 获取，将 JSON 的 `content` 作 Base64 解码后保存为 `data/raw/gentd.csv`。阿里 GPU 2020 的任务、作业和标签压缩表从[官方说明](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020)下载到同一目录，保留官方文件名。MIT GPU 文件由 `prepare_mit.py` 下载。TimeXer 来自 [固定提交](https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e)，解包至 `upstream/Time-Series-Library`。
+
+```powershell
+$py = 'D:\anaconda\envs\DC-env\python.exe'
+& $py prepare_ali_join.py
+$run = & $py run.py dispatch --profile arrival-pilot --seed 11
+& $py plot_results.py $run
+```
+
+`plot_results.py` 支持完整运行和单模块运行，输出到对应运行的 `figures` 目录。论文结果分析及复现实验见 [结果分析提纲](reports/结果分析提纲.md)。
+
+当前验收为三个模块的冒烟运行。结果位于 runs/20261210-180127-075975，包含模型权重、原始 CSV、各模块运行耗时和汇总表。
+
+在本目录运行以下 PowerShell 命令。DC-env 已含 PyTorch、NumPy、Pandas、SciPy。补充依赖安装在项目内。
+
+```powershell
+$py = 'D:\anaconda\envs\DC-env\python.exe'
+& $py -m pip install --target .deps --no-deps -r requirements-smoke.txt
+& $py prepare.py
+& $py prepare_ali.py
+& $py prepare_mit.py
+$run = & $py run.py all
+& $py summarize.py $run
+```
+
+可单独调用 run.py forecast、run.py dispatch、run.py control。control 单独运行时使用固定需求，all 模式从调度结果构造需求水平。失败尝试保留在 runs 中。
+
+## 当前证据
+
+- 预测采用固定提交的 Time-Series-Library TimeXer、分位数头和滚动校准。已下载 24 个 MIT 独立作业，按作业划分数据，每个作业选取一张 GPU，时间分辨率 1 秒，预测 1–4 秒。该结果仅用于校验代码和因果切分。
+- 调度采用 GenTD26 与阿里 GPU 2020 任务表，含并行候选、即时资源掩码、贪心和无拆分基线。旧冒烟记录用任务启动时间近似到达。新的导入脚本已将 5,000 条任务记录关联至原始作业提交时间，待接入调度器。负载混合比例、功耗和时限仍采用原型参数。
+- 控制采用线性热模型与电池轨迹。正常、低 SOC 和高温初态下，在相同终端恢复义务下，加入恢复期峰值目标后，样例峰值由 6.9 kW 降至 5.4 kW。当前控制为开环优化，下一步实现逐分钟滚动、期限库存和向 PPO 反馈。
+
+## 后续验收
+
+1. 扩展 MIT 独立作业，核对 Zenodo 的 M100 机架文件及可获取性。校验有效作业覆盖和泛化表现后再冻结预测协议。
+2. 接入 [阿里任务与作业联接样本](data/derived/ali_join_pilot_5000.csv)，完成秒级推理队列、批任务延期和可复核的并行成本模型，并冻结 28 天英国公共外生数据。联接用 `prepare_ali_join.py` 复跑，审计见 [联接报告](reports/ali_join_pilot_5000.json)。原始业务标签仅在 548 条任务记录上有值，记录中的模型类型不能单独用于判定训练或推理。
+3. 完成站内可行性反馈、滚动控制和同等恢复义务对照，跑期限反例与超时回退检查。
+4. 用五种子和独立场景块运行正式对照、消融及压力测试，再生成论文图表和结果初稿。
+
+当前需要的公开数据小样本已到位。M100 未能解析域名，尚未确认可单独下载的机架文件名。正式训练资源等单种子先导测速后决定。

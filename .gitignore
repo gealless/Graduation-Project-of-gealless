@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/实验工程/
+/实验工程/*
+!/实验工程/*.py
+!/实验工程/README.md
+!/实验工程/requirements-smoke.txt
+!/实验工程/src/
+/实验工程/src/__pycache__/
+!/实验工程/reports/
+/实验工程/reports/*
+!/实验工程/reports/结果分析提纲.md
+!/实验工程/reports/figures/
