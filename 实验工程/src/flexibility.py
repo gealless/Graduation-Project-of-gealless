@@ -21,6 +21,32 @@ MODES = {'neither': (False, False), 'delay_only': (True, False),
          'split_only': (False, True), 'both': (True, True)}
 
 
+def deadline_calendar(capacity, reserve, busy, jobs, now):
+    """Find an EDF, non-preemptive witness using estimated release times.
+
+    busy contains (site, slots, estimated_release). jobs contains
+    (id, slots, estimated_duration, deadline). Failure is failure of this
+    constructive schedule, not a proof of global infeasibility.
+    """
+    planned=list(busy)
+    for identity,slots,duration,deadline in sorted(jobs,key=lambda job:(job[3],job[0])):
+        candidates=[]
+        for site,total in enumerate(capacity):
+            if slots>total-reserve:
+                continue
+            times=sorted({now,*[finish for s,_,finish in planned if s==site and finish>=now]})
+            for start in times:
+                occupied=sum(g for s,g,finish in planned if s==site and finish>start)
+                if occupied+slots<=total-reserve and start+duration<=deadline:
+                    candidates.append((start+duration,site,start))
+                    break
+        if not candidates:
+            return False,identity
+        finish,site,_=min(candidates)
+        planned.append((site,slots,finish))
+    return True,''
+
+
 @dataclass(frozen=True)
 class Task:
     submit: float
@@ -45,7 +71,7 @@ def fit_estimates(tasks):
 
 
 def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead,
-           capacity=CAPACITY, inference_reserve=0):
+           capacity=CAPACITY, inference_reserve=0, admission_check=False):
     if inference_reserve < 0 or inference_reserve > min(capacity):
         raise ValueError('Reserve must be between zero and per-site capacity')
     groups, classes = estimates
@@ -81,6 +107,19 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                          energy*(PRICE[site]+CARBON[site]), projected_finish, site, parts)
                 candidates.append((score, site, parts, gpu, predicted))
         return min(candidates) if candidates else None
+
+    def admission(t,now):
+        busy=[]
+        for identity,(site,gpu) in running.items():
+            row=records[identity]
+            duration=estimate(tasks[identity])[1]
+            if row['parts']==2:
+                duration=duration/(1+gain)+overhead
+            release=max(now+1,row['start_s']+duration)
+            busy.append((site,gpu,release))
+        jobs=[(job.task_id,job.gpus,estimate(job)[1],records[job.task_id]['deadline_s'])
+              for job in [*pending.values(),t]]
+        return deadline_calendar(capacity,inference_reserve,busy,jobs,now)[0]
 
     def launch(t, now, candidate):
         _, site, parts, gpu, predicted = candidate
@@ -121,8 +160,11 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 submit_s=now, accept_s=None, start_s=None, finish_s=None, deadline_s=deadline,
                 site=None, parts=None, gpu_slots=None, requested_gpu_slots=t.gpus,
                 images=t.images, estimated_service_s=None, split_overhead_s=0.,
-                reserve_blocked_events=0, status='rejected')
+                reserve_blocked_events=0, admission_rejected=False, status='rejected')
             if t.batch and delay:
+                if admission_check and not admission(t,now):
+                    records[t.task_id]['admission_rejected']=True
+                    continue
                 records[t.task_id].update(accept_s=now, status='waiting')
                 pending[t.task_id] = t
                 heapq.heappush(queue, (deadline, 1, t.task_id))

@@ -1,9 +1,24 @@
 import unittest
 
-from src.flexibility import Task, power_and_accounting, replay
+from src.flexibility import Task, power_and_accounting, replay, deadline_calendar
 
 
 class FlexibilityTest(unittest.TestCase):
+    def test_deadline_calendar_competes_for_future_capacity(self):
+        busy=[(0,2,50)]
+        self.assertTrue(deadline_calendar((2,),0,busy,[('a',2,20,70)],0)[0])
+        self.assertFalse(deadline_calendar((2,),0,busy,
+                                          [('a',2,20,70),('b',2,20,75)],0)[0])
+        self.assertFalse(deadline_calendar((2,),1,[],[('a',2,20,70)],0)[0])
+
+    def test_infeasible_admission_is_rejected_before_acceptance(self):
+        tasks=[Task(0,20,2,1,True,'a')]
+        rows,_=replay(tasks,({}, {True:(20,20)}),0,120,True,False,60,.55,2,
+                      (2,2,2),1,True)
+        self.assertEqual(rows.iloc[0].status,'rejected')
+        self.assertTrue(rows.iloc[0].admission_rejected)
+        self.assertIsNone(rows.iloc[0].accept_s)
+
     def test_reserve_preserves_inference_but_expires_oversized_batch(self):
         tasks=[Task(0,20,2,1,True,'batch'),Task(1,10,1,1,False,'infer')]
         rows,_=replay(tasks,({}, {True:(20,20),False:(10,10)}),

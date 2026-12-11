@@ -17,6 +17,9 @@ def main():
     fig,axes=plt.subplots(1,2,figsize=(8,3.4),layout='constrained')
     for ax,batch in zip(axes,(False,True)):
         modes=([('queue','No reserve','#006c85'),('reserve_1','Reserve 1 slot','#ac532a'),
+                ('calendar_1','Reserve + admission check','#5c577c')]
+               if 'calendar_1' in set(data['mode']) else
+               [('queue','No reserve','#006c85'),('reserve_1','Reserve 1 slot','#ac532a'),
                 ('reserve_2','Reserve 2 slots','#5c577c')]
                if 'reserve_1' in set(data['mode']) else
                [('neither','Immediate admission','#006c85'),('delay_only','Batch queue','#ac532a')])
