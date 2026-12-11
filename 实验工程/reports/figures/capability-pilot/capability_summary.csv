@@ -1,0 +1,6 @@
+scenario,initial_temperature_c,initial_soc_kwh,immediate_gpu_capacity,candidate_gpu_minutes,candidate_deadline,obligations,baseline_feasible,feasible,status,solve_s
+reference,24.0,1.2,2,45,30,"[[30.0, 90]]",True,True,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.02295400000000003
+tight_deadline,24.0,1.2,2,45,30,"[[35.0, 20]]",True,False,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),0.01728850000000004
+warm,26.9,1.2,2,45,30,"[[30.0, 90]]",True,True,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.020057699999999956
+low_soc,24.0,0.4,2,45,30,"[[30.0, 90]]",True,True,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.018515300000000012
+warm_low_soc,26.5,0.5,2,45,30,"[[30.0, 90]]",True,False,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound),0.018925100000000028

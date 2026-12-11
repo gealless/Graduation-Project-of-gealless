@@ -1,5 +1,10 @@
 # 实验工程
 
+第三点有限窗口能力反例用 `python capability_pilot.py` 运行，
+验收用 `python -m unittest test_capability`。该版本使用单站可分工作量 LP，
+联合期限、热状态、SOC、响应功率和终端恢复条件。参数经过反例探索后固定，
+结果属于机制验证。后续需要离散任务检查和滚动执行。
+
 期限接纳检查使用 `python congestion_pilot.py --admission-study --data-root <数据目录>`。
 检查器以训练段第 90 百分位时长估计，构造包含已运行任务、待启动义务及候选任务的
 EDF 非抢占日历。返回成功说明该估计场景有构造调度，失败说明该构造未找到调度。
