@@ -1,0 +1,9 @@
+{
+  "cases": 24,
+  "arrivals_per_case": 8401,
+  "station_minutes": 522720,
+  "paired_effect_rows": 320,
+  "unit_tests": 3,
+  "passed": true,
+  "run": "20261211-180256-226660"
+}

@@ -1,0 +1,11 @@
+{
+  "seed": 11,
+  "profile": "flexibility-pilot",
+  "python": "3.9.23",
+  "modules": {
+    "dispatch": {
+      "status": "ok",
+      "seconds": 9.886516499999999
+    }
+  }
+}

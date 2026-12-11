@@ -12,10 +12,10 @@ root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
 parser.add_argument('module',choices=['all','forecast','dispatch','control'])
 parser.add_argument('--seed',type=int,default=11)
-parser.add_argument('--profile',choices=['smoke','arrival-pilot'],default='smoke')
+parser.add_argument('--profile',choices=['smoke','arrival-pilot','flexibility-pilot'],default='smoke')
 args=parser.parse_args()
-if args.profile=='arrival-pilot' and args.module!='dispatch':
-    parser.error('arrival-pilot requires the dispatch module')
+if args.profile!='smoke' and args.module!='dispatch':
+    parser.error(f'{args.profile} requires the dispatch module')
 out=root/'runs'/datetime.now().strftime('%Y%m%d-%H%M%S-%f')
 out.mkdir(parents=True)
 status={'seed':args.seed,'profile':args.profile,'python':platform.python_version(),'modules':{}}
@@ -24,7 +24,9 @@ for name in modules:
     start=perf_counter()
     try:
         module=importlib.import_module('src.'+name)
-        if name=='dispatch':
+        if args.profile=='flexibility-pilot':
+            importlib.import_module('src.flexibility').run(root,out,args.seed)
+        elif name=='dispatch':
             module.run(root,out,args.seed,profile=args.profile)
         else:
             module.run(root,out,args.seed)

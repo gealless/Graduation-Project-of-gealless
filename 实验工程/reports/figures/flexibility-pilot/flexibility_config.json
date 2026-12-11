@@ -1,0 +1,270 @@
+{
+  "seed": 11,
+  "deterministic": true,
+  "diagnostics_days": [
+    18,
+    23
+  ],
+  "observation_end_s": 1990800,
+  "gpu_capacity": [
+    4,
+    4,
+    4
+  ],
+  "price": [
+    0.15,
+    0.21,
+    0.18
+  ],
+  "carbon": [
+    0.24,
+    0.12,
+    0.3
+  ],
+  "idle_gpu_kw": 0.07,
+  "active_increment_kw": 0.17,
+  "task_aux_kw": 0.08,
+  "batch_sla_s": [
+    600,
+    1800
+  ],
+  "inference_sla_s": 90,
+  "gains": [
+    0.3,
+    0.55,
+    0.8
+  ],
+  "overhead_s": [
+    0,
+    2,
+    8
+  ],
+  "runtime_quantiles": [
+    0.5,
+    0.9
+  ],
+  "runtime_estimate_groups": [
+    [
+      false,
+      1,
+      [
+        19.0,
+        36.0
+      ]
+    ],
+    [
+      false,
+      8,
+      [
+        27.0,
+        65.0
+      ]
+    ],
+    [
+      false,
+      4,
+      [
+        27.0,
+        63.0
+      ]
+    ],
+    [
+      false,
+      2,
+      [
+        22.0,
+        40.89999999999998
+      ]
+    ],
+    [
+      true,
+      1,
+      [
+        170.0,
+        598.0
+      ]
+    ],
+    [
+      true,
+      2,
+      [
+        192.5,
+        635.0
+      ]
+    ],
+    [
+      false,
+      5,
+      [
+        108.0,
+        119.2
+      ]
+    ],
+    [
+      false,
+      3,
+      [
+        43.0,
+        46.0
+      ]
+    ]
+  ],
+  "fallback_estimates_s": [
+    [
+      false,
+      [
+        22.0,
+        47.0
+      ]
+    ],
+    [
+      true,
+      [
+        173.0,
+        602.0
+      ]
+    ]
+  ],
+  "source_audit": {
+    "sha256": {
+      "data\\raw\\gentd.csv": "263fb88f1095f62d360cf89ded8cfc24fa2c5d111c1b16e7aaa9ccbfc4b37d78",
+      "data\\derived\\ali_join_pilot_5000.csv": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81"
+    },
+    "split_days": {
+      "train": [
+        0,
+        14
+      ],
+      "validation": [
+        14,
+        18
+      ],
+      "test": [
+        18,
+        23
+      ]
+    },
+    "source_rows": {
+      "inference": 26823,
+      "batch": 5000
+    },
+    "inference_success_with_duration": 26392,
+    "batch_eligible_rows": 4458,
+    "batch_unique_eligible_jobs": 4350,
+    "counts_by_day": {
+      "0": {
+        "batch": 144,
+        "inference": 106
+      },
+      "1": {
+        "batch": 176,
+        "inference": 95
+      },
+      "2": {
+        "batch": 168,
+        "inference": 111
+      },
+      "3": {
+        "batch": 129,
+        "inference": 64
+      },
+      "4": {
+        "batch": 117,
+        "inference": 749
+      },
+      "5": {
+        "batch": 160,
+        "inference": 1415
+      },
+      "6": {
+        "batch": 129,
+        "inference": 1464
+      },
+      "7": {
+        "batch": 112,
+        "inference": 1380
+      },
+      "8": {
+        "batch": 135,
+        "inference": 109
+      },
+      "9": {
+        "batch": 114,
+        "inference": 1495
+      },
+      "10": {
+        "batch": 125,
+        "inference": 1582
+      },
+      "11": {
+        "batch": 109,
+        "inference": 1582
+      },
+      "12": {
+        "batch": 107,
+        "inference": 1591
+      },
+      "13": {
+        "batch": 106,
+        "inference": 1885
+      },
+      "14": {
+        "batch": 130,
+        "inference": 303
+      },
+      "15": {
+        "batch": 148,
+        "inference": 284
+      },
+      "16": {
+        "batch": 138,
+        "inference": 1789
+      },
+      "17": {
+        "batch": 107,
+        "inference": 2627
+      },
+      "18": {
+        "batch": 105,
+        "inference": 2259
+      },
+      "19": {
+        "batch": 147,
+        "inference": 2466
+      },
+      "20": {
+        "batch": 149,
+        "inference": 2145
+      },
+      "21": {
+        "batch": 152,
+        "inference": 554
+      },
+      "22": {
+        "batch": 160,
+        "inference": 264
+      }
+    },
+    "scenario": {
+      "gpu_per_site": 4,
+      "sites": 3,
+      "batch_deadline_s": 600,
+      "inference_deadline_s": 90,
+      "price_per_kwh": [
+        0.15,
+        0.21,
+        0.18
+      ],
+      "carbon_kg_per_kwh": [
+        0.24,
+        0.12,
+        0.3
+      ]
+    }
+  },
+  "source_sha256": {
+    "run.py": "5fb9e3f1ef552bfd8ee20a3ea3f2e70e1b1cf8b026ba134057f856cc19012ecb",
+    "src\\dispatch.py": "0c79d0f03700f5018849a620da83d589a6967bf7c5d6817781a44dcf3f8c704d",
+    "src\\flexibility.py": "5a75aabcaab51f5d5967e7402693327810acadeb34f2b1ce810f95521301e169"
+  }
+}

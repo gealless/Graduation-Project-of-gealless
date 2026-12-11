@@ -158,10 +158,86 @@ def main():
         if path.exists():
             render(path,output,label)
             inputs[path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
+    path=run/'flexibility_daily.csv'
+    if path.exists():
+        flexibility(path,output,label)
+        inputs[path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
     if len(inputs)==1:
         parser.error('the run contains no module result CSV')
     (output/'inputs.json').write_text(json.dumps(inputs,indent=2)+'\n',encoding='utf-8')
     print(output)
+
+
+def flexibility(path, output, label):
+    daily=pd.read_csv(path)
+    order=['neither','delay_only','split_only','both']
+    main=daily[daily.gain.eq(.55)&daily.overhead_s.eq(2)]
+    fig,axes=plt.subplots(2,2,figsize=(8,5.5),layout='constrained')
+    fig.suptitle(label)
+    for ax,(batch,sla) in zip(axes.flat,[(False,1800),(True,1800),(False,600),(True,600)]):
+        rows=main[main.batch.eq(batch)&main.batch_sla_s.eq(sla)]
+        for block,day in rows.groupby('block'):
+            ax.plot(range(4),day.set_index('mode').loc[order,'on_time_rate']*100,
+                    'o-',alpha=.6,label=f'Day {block}')
+        ax.set(xticks=range(4),xticklabels=['Neither','Delay','Split','Both'],
+               ylabel='On-time arrivals (%)')
+        ax.set_title(f'{"Batch" if batch else "Inference"} | batch SLA {sla} s',loc='right',fontsize=9)
+        low=rows.on_time_rate.min()*100
+        ax.set_ylim(max(0,low-1),100.5)
+    axes.flat[0].legend(fontsize=7,ncol=3)
+    export(fig,output,'flexibility_ablation',{'daily':main},
+           f'{label}。每条线为同一个诊断日。每类业务的准时率以同类到达数为分母。')
+
+    sweep=daily[daily.batch_sla_s.eq(1800)&~daily.batch].copy()
+    cells=sweep.groupby(['mode','gain','overhead_s'],as_index=False).agg(
+        arrivals=('arrivals','sum'),on_time=('on_time','sum'),kwh=('kwh','sum'))
+    cells['rate']=100*cells.on_time/cells.arrivals
+    fig,axes=plt.subplots(2,2,figsize=(8,5.5),layout='constrained')
+    fig.suptitle(label)
+    for ax,(mode,metric,reference) in zip(axes.flat,[
+        ('split_only','rate','neither'),('both','rate','delay_only'),
+        ('split_only','kwh','neither'),('both','kwh','delay_only')]):
+        grid=cells[cells['mode'].eq(mode)].pivot(index='gain',columns='overhead_s',values=metric)
+        delta=grid-cells.loc[cells['mode'].eq(reference),metric].iloc[0]
+        bound=max(abs(delta.to_numpy()).max(),.01)
+        ax.imshow(delta,cmap='RdBu_r',vmin=-bound,vmax=bound,aspect='auto')
+        for i in range(len(delta.index)):
+            for j in range(len(delta.columns)):
+                ax.text(j,i,f'{delta.iloc[i,j]:+.2f}',ha='center',va='center',
+                        bbox=dict(facecolor='white',alpha=.8,edgecolor='none',pad=1))
+        ax.set(xticks=range(len(delta.columns)),xticklabels=delta.columns,
+               yticks=range(len(delta.index)),yticklabels=delta.index,
+               xlabel='Overhead (s)',ylabel='Parallel gain')
+        units='on-time (pp)' if metric=='rate' else 'energy (kWh)'
+        ax.set_title(f'{mode} vs {reference} | {units}',loc='right',fontsize=8)
+    export(fig,output,'flexibility_sensitivity',{'cells':cells},
+           f'{label}。推理准时率与任务增量能耗，按 5 个诊断日汇总。'
+           '每组与相同延期条件下的无拆分配置配对。')
+    case=path.parent/'1800_both_0.55_2'
+    power_path=case/'site_power.csv'
+    obligations_path=case/'obligations.csv'
+    if power_path.exists() and obligations_path.exists():
+        power=pd.read_csv(power_path)
+        obligations=pd.read_csv(obligations_path)
+        start=18*86400
+        power=power[power.minute_start_s.between(start,start+86400,inclusive='left')].copy()
+        power['elapsed_h']=(power.minute_start_s-start)/3600
+        grid=pd.DataFrame({'time_s':range(start,start+86400,900)})
+        work=obligations.groupby('time_s').remaining_gpu_s.sum()
+        grid['remaining_gpu_s']=grid.time_s.map(work).fillna(0)
+        grid['elapsed_h']=(grid.time_s-start)/3600
+        fig,axes=plt.subplots(2,1,figsize=(8,5),layout='constrained',sharex=True)
+        fig.suptitle(label)
+        for site,trace in power.groupby('site'):
+            axes[0].plot(trace.elapsed_h,trace.it_kw,lw=.8,label=f'Site {site}')
+        axes[0].set_ylabel('Minute-mean IT power (kW)')
+        axes[0].legend(fontsize=8,ncol=3)
+        axes[1].step(grid.elapsed_h,grid.remaining_gpu_s,where='post')
+        axes[1].set(xlabel='Hours from diagnostic day 18',ylabel='Estimated outstanding GPU·s')
+        export(fig,output,'control_inputs',{'site_power':power,'obligations':grid},
+               f'{label}。主参数双柔性工况，第一个完整诊断日。上图为各站分钟平均 IT 功率，'
+               '下图为每 15 分钟已接纳待启动和运行任务的剩余 GPU·s 估计。'
+               '快照之间的阶梯线仅帮助阅读。该估计以训练段时长统计构造。')
 
 
 if __name__=='__main__':

@@ -2,6 +2,26 @@
 
 ## 图表与真实到达先导
 
+### 第 4 章柔性机制实验
+
+```powershell
+$py = 'D:\anaconda\envs\DC-env\python.exe'
+& $py -m unittest test_flexibility
+$run = & $py run.py dispatch --profile flexibility-pilot --seed 11
+& $py plot_results.py $run
+& $py verify_flexibility.py $run
+```
+
+先用下文的数据来源准备 `data/raw/gentd.csv` 和阿里 GPU 2020 压缩表，再运行 `prepare_ali_join.py`。该配置是确定性回放。种子随运行存档。诊断窗口用相对日 18–22，末尾附 1 小时用于观察收尾。每个工况目录有三张表：
+
+- `tasks.csv` 按任务记录提交、接纳、启动、完成、截止与状态。任务能耗和成本是增量口径，按到达日归属。
+- `site_power.csv` 用相同的相对时钟记录每站每分钟平均 IT 功率、IT 电量及其空闲、GPU 增量和任务辅助功率成分。分钟时间戳是区间左端，功率单位 kW，电量单位 kWh。
+- `obligations.csv` 在每 15 分钟边界处理完当时事件后记录待启动与运行任务。运行任务已绑定中心，等待任务的中心为空，由 `eligible_site_mask` 指定候选中心，位 0–2 对应站 0–2。剩余服务时间是当时可获得的估计，乘以 GPU 槽位得到估计 GPU·s。某一快照没有任务时可用固定 900 秒时间网格补齐空状态。
+
+输出的 IT 轨迹可用于控制回放。闭环接受新的调度动作时应重新积分 IT 轨迹，再由控制模型计算冷却、储能与接入功率。结果见[三章结果分析提纲](reports/结果分析提纲.md)。
+
+已归档的柔性实验摘要、配置、消融图、敏感性图和控制输入图位于 [flexibility-pilot](reports/figures/flexibility-pilot)。完整逐任务和逐分钟数据保存在运行目录。校验入口检查 24 个工况的任务配对、电量守恒和任务义务字段。该先导使用已分析过的诊断日，正式结论还需独立留出验证。
+
 使用 Python 3.9、Matplotlib 3.9.4、Pandas 2.3.3、NumPy 2.0.2、PyTorch 2.8 CPU 和 SciPy。输入数据存放于 `data/raw`。GenTD26 请求表可通过 [固定 Git blob](https://api.github.com/repos/alibaba/clusterdata/git/blobs/db8d3cfaea62e7086aff40e98ab6446619d9e5ce) 获取，将 JSON 的 `content` 作 Base64 解码后保存为 `data/raw/gentd.csv`。阿里 GPU 2020 的任务、作业和标签压缩表从[官方说明](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020)下载到同一目录，保留官方文件名。MIT GPU 文件由 `prepare_mit.py` 下载。TimeXer 来自 [固定提交](https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e)，解包至 `upstream/Time-Series-Library`。
 
 ```powershell
