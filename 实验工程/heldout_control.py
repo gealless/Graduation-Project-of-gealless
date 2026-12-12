@@ -20,7 +20,7 @@ ALLOWANCE_KW = .10
 SERVICE_TOLERANCE = .02
 
 
-def workload(input_path, batch_path):
+def workload(input_path, batch_path, window_specs=WINDOWS):
     infer = pd.read_csv(input_path)
     batch = pd.read_csv(batch_path)
     eligible = batch[batch.total_requested_gpu.gt(0)&batch.total_requested_gpu.le(2)
@@ -28,7 +28,7 @@ def workload(input_path, batch_path):
     selected = eligible.sort_values(['job_submit_s','task_start_s','job_name','task_name']).drop_duplicates('job_name')
     anchor = selected.job_submit_s.min()
     windows = {}
-    for day,hour,batch_day,response in WINDOWS:
+    for day,hour,batch_day,response in window_specs:
         duration = (response+240)*60
         start = day*DAY+hour*3600
         batch_start = anchor+batch_day*DAY+hour*3600

@@ -35,8 +35,8 @@ def windows(events):
 
 def experiment(tasks, estimates, start, method, scenario, force=False, *,
                controller_type=QueueControl, controller_options=None, response=30, recovery=240,
-               retry_committed=False):
-    end = start+(response+recovery+30)*60
+               retry_committed=False, followup=30):
+    end = start+(response+recovery+followup)*60
     capacity = (2,2,2)
     temperature,soc,mismatch = INITIAL[scenario]
     groups,classes = estimates

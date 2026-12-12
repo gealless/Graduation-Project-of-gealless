@@ -1,0 +1,184 @@
+{
+  "source": {
+    "sha256": {
+      "data\\raw\\gentd.csv": "263fb88f1095f62d360cf89ded8cfc24fa2c5d111c1b16e7aaa9ccbfc4b37d78",
+      "data\\derived\\ali_join_pilot_5000.csv": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81"
+    },
+    "split_days": {
+      "train": [
+        0,
+        14
+      ],
+      "validation": [
+        14,
+        18
+      ],
+      "test": [
+        18,
+        23
+      ]
+    },
+    "source_rows": {
+      "inference": 26823,
+      "batch": 5000
+    },
+    "inference_success_with_duration": 26392,
+    "batch_eligible_rows": 4458,
+    "batch_unique_eligible_jobs": 4350,
+    "counts_by_day": {
+      "0": {
+        "batch": 144,
+        "inference": 106
+      },
+      "1": {
+        "batch": 176,
+        "inference": 95
+      },
+      "2": {
+        "batch": 168,
+        "inference": 111
+      },
+      "3": {
+        "batch": 129,
+        "inference": 64
+      },
+      "4": {
+        "batch": 117,
+        "inference": 749
+      },
+      "5": {
+        "batch": 160,
+        "inference": 1415
+      },
+      "6": {
+        "batch": 129,
+        "inference": 1464
+      },
+      "7": {
+        "batch": 112,
+        "inference": 1380
+      },
+      "8": {
+        "batch": 135,
+        "inference": 109
+      },
+      "9": {
+        "batch": 114,
+        "inference": 1495
+      },
+      "10": {
+        "batch": 125,
+        "inference": 1582
+      },
+      "11": {
+        "batch": 109,
+        "inference": 1582
+      },
+      "12": {
+        "batch": 107,
+        "inference": 1591
+      },
+      "13": {
+        "batch": 106,
+        "inference": 1885
+      },
+      "14": {
+        "batch": 130,
+        "inference": 303
+      },
+      "15": {
+        "batch": 148,
+        "inference": 284
+      },
+      "16": {
+        "batch": 138,
+        "inference": 1789
+      },
+      "17": {
+        "batch": 107,
+        "inference": 2627
+      },
+      "18": {
+        "batch": 105,
+        "inference": 2259
+      },
+      "19": {
+        "batch": 147,
+        "inference": 2466
+      },
+      "20": {
+        "batch": 149,
+        "inference": 2145
+      },
+      "21": {
+        "batch": 152,
+        "inference": 554
+      },
+      "22": {
+        "batch": 160,
+        "inference": 264
+      }
+    },
+    "scenario": {
+      "gpu_per_site": 4,
+      "sites": 3,
+      "batch_deadline_s": 600,
+      "inference_deadline_s": 90,
+      "price_per_kwh": [
+        0.15,
+        0.21,
+        0.18
+      ],
+      "carbon_kg_per_kwh": [
+        0.24,
+        0.12,
+        0.3
+      ]
+    }
+  },
+  "inputs": {
+    "BurstGPT_1.csv": "3e77428f07b25f11604c4f90b3cbed53c1803d9f347ebbd257d2ab2145e43d53",
+    "ali_join_pilot_5000.csv": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81"
+  },
+  "windows": {
+    "d4_r120": [
+      120,
+      652
+    ],
+    "d5_r120": [
+      120,
+      1032
+    ]
+  },
+  "source_sha256": {
+    "deferred_control_pilot.py": "d04ce21c1b9ab996461fce59cf5775c30e312770d15057d3bee0cd1131208f44",
+    "heldout_control.py": "726a99fd13a5341e28e60c57237bb00f20f727a20dc0c04511b63c5e8f7f3fa2",
+    "queue_control_pilot.py": "8cf4a1faa7e92f9d5088eb5c591afa329412d89d7602838a48a6af2b32fd8e5d",
+    "src/flexibility.py": "52612122de8c60ba1364589b3aa50f346abf33773c9c7e346c53477a66da4de8",
+    "src/queue_control.py": "3653ef05619bca0ce121d0b5b310cde8a5c3c57075bd71788a06bf2ff8a87b28",
+    "src/policy_control.py": "a596bb3587d5ccc62f80ec13601c047053aa05516b5c4fa59661f688ad95bcbb"
+  },
+  "recovery_minutes": 240,
+  "followup_minutes": 30,
+  "allowance_kw": 0.1,
+  "no_export": true,
+  "service_tolerance": 0.02,
+  "source_windows": [
+    [
+      4,
+      14,
+      25,
+      30
+    ],
+    [
+      5,
+      14,
+      26,
+      30
+    ]
+  ],
+  "common_arrival_minutes": 270,
+  "common_observation_minutes": 390,
+  "full_response_headroom": true,
+  "retry": "Retry batch admission on minute ticks after committed_minute rejection"
+}

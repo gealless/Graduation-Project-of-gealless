@@ -95,7 +95,8 @@ class QueueControl:
 
     def __init__(self,start,end,method,capacity,temperature,soc,mismatch=0.,
                  force_timeout=False,response_minutes=30,recovery_minutes=240,
-                 estimate_duration=None,no_export=False,candidate_allowance_kw=0.):
+                 estimate_duration=None,no_export=False,candidate_allowance_kw=0.,
+                 full_response_headroom=False, battery_tracking=False):
         self.start, self.end = start,end
         self.control_end = start+(response_minutes+recovery_minutes)*60
         self.response_end = start+response_minutes*60
@@ -113,6 +114,8 @@ class QueueControl:
         self.estimate_duration = estimate_duration
         self.no_export = no_export
         self.candidate_allowance_kw = candidate_allowance_kw
+        self.full_response_headroom = full_response_headroom
+        self.battery_tracking = battery_tracking
         self.active = {}
         self.actual = self.idle_kw.copy()*0
         self.last = start
@@ -147,6 +150,10 @@ class QueueControl:
         for site,(cool,ch,dis,status,elapsed,source) in enumerate(self.actions):
             it = self.idle_kw[site]+self.actual[site]
             requested_dis = dis
+            if self.battery_tracking and responds[0]:
+                # Model an inverter tracking the metered demand during the minute.
+                available = max(0.,(self.soc[site]-SOC_MIN)*60*ETA)
+                dis = min(BAT_MAX,available,max(dis,it+cool+ch-cap[0]))
             if self.no_export:
                 dis = min(dis,it+cool+ch)
             self.temperature[site] = .98*self.temperature[site]+.02*ambient+.05*it-.12*cool
@@ -156,7 +163,8 @@ class QueueControl:
                 it_kw=it,cooling_kw=cool,charge_kw=ch,discharge_kw=dis,grid_kw=grid,
                 cap_kw=cap[0],responding=responds[0],shortfall_kw=max(0.,grid-cap[0]),
                 temperature_c=self.temperature[site],soc_kwh=self.soc[site],
-                clipped_discharge_kw=requested_dis-dis,
+                clipped_discharge_kw=max(0.,requested_dis-dis),
+                additional_tracking_kw=max(0.,dis-requested_dis),
                 solve_s=elapsed,solver_status=status,source=source))
         self.actual.fill(0)
         if now==self.control_end:
@@ -265,6 +273,8 @@ class QueueControl:
                 # committed minute. Clip to the station's physical IT bound.
                 max_it = self.idle_kw[site]+self.capacity[site]*(ACTIVE_INCREMENT_KW+AUX_KW)
                 profile[0] = min(max_it,profile[0]+ACTIVE_INCREMENT_KW+AUX_KW)
+                if self.full_response_headroom and responding[0]:
+                    profile[0] = max_it
             injected = self.force_timeout and now==self.start+600 and site==0
             plan,status,elapsed = solve(profile,caps,responding,self.temperature[site],
                 self.soc[site],AMBIENT,self.margin,self.target_soc,
