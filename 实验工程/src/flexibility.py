@@ -73,7 +73,8 @@ def fit_estimates(tasks):
 
 
 def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead,
-           capacity=CAPACITY, inference_reserve=0, admission_check=False, controller=None):
+           capacity=CAPACITY, inference_reserve=0, admission_check=False, controller=None,
+           retry_committed=False):
     if inference_reserve < 0 or inference_reserve > min(capacity):
         raise ValueError('Reserve must be between zero and per-site capacity')
     groups, classes = estimates
@@ -88,6 +89,7 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
             heapq.heappush(queue, (timestamp, 4, ''))
     available = list(capacity)
     pending, running, records, snapshots = {}, {}, {}, []
+    deferred = {}
 
     def estimate(t):
         return groups.get(t.group, classes[t.batch])
@@ -171,6 +173,9 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 if task_id in pending:
                     del pending[task_id]
                     records[task_id]['status'] = 'expired'
+                if task_id in deferred:
+                    del deferred[task_id]
+                    records[task_id].update(status='rejected', admission_rejected=True)
             elif event == 2:
                 arrivals.append(tasks[task_id])
             elif event == 3:
@@ -191,6 +196,12 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 reserve_blocked_events=0, admission_rejected=False, status='rejected')
             if t.batch and delay:
                 if (admission_check or (controller is not None and controller.joint)) and not admission(t,now):
+                    if (retry_committed and controller is not None and controller.joint
+                            and controller.candidates[-1]['reason']=='committed_minute'):
+                        deferred[t.task_id] = t
+                        records[t.task_id].update(status='deferred', first_deferred_s=now)
+                        heapq.heappush(queue,(deadline,1,t.task_id))
+                        continue
                     records[t.task_id]['admission_rejected']=True
                     continue
                 records[t.task_id].update(accept_s=now, status='waiting')
@@ -200,6 +211,14 @@ def replay(tasks, estimates, start, end, delay, split, batch_sla, gain, overhead
                 candidate = choose(t, now)
                 if candidate is not None:
                     launch(t, now, candidate)
+
+        if tick and now<end:
+            for t in sorted(deferred.values(),key=lambda t:(records[t.task_id]['deadline_s'],t.task_id)):
+                row = records[t.task_id]
+                if now+estimate(t)[1]<=row['deadline_s'] and admission(t,now):
+                    row.update(accept_s=now,status='waiting')
+                    pending[t.task_id] = t
+                    del deferred[t.task_id]
 
         for t in sorted(pending.values(), key=lambda t: (records[t.task_id]['deadline_s'], t.task_id)):
             candidate = choose(t, now)

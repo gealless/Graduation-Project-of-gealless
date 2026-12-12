@@ -34,7 +34,8 @@ def windows(events):
 
 
 def experiment(tasks, estimates, start, method, scenario, force=False, *,
-               controller_type=QueueControl, controller_options=None, response=30, recovery=240):
+               controller_type=QueueControl, controller_options=None, response=30, recovery=240,
+               retry_committed=False):
     end = start+(response+recovery+30)*60
     capacity = (2,2,2)
     temperature,soc,mismatch = INITIAL[scenario]
@@ -47,7 +48,7 @@ def experiment(tasks, estimates, start, method, scenario, force=False, *,
                               estimate_duration=duration_estimate,**(controller_options or {}))
     records,obligations = replay(tasks,estimates,start,end,True,True,1800,.55,2,
         capacity,inference_reserve=int(method=='fixed_reserve'),
-        admission_check=method=='local',controller=control)
+        admission_check=method=='local',controller=control,retry_committed=retry_committed)
     records,power = power_and_accounting(records,start,end,capacity)
     trace = pd.DataFrame(control.logs)
     assert np.allclose(trace.sort_values(['site','time_s']).it_kw,power.it_kw,atol=1e-8,rtol=0)
