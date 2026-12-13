@@ -1,0 +1,23 @@
+{
+  "study": "duration-headroom",
+  "run_id": "20261213-184258-886004-deferred-control",
+  "cases": 6,
+  "absolute_tolerance": 1e-07,
+  "protocol_differences": [],
+  "summary_differences": [],
+  "source_hash_differences": {
+    "deferred_control_pilot.py": {
+      "archive": "d04ce21c1b9ab996461fce59cf5775c30e312770d15057d3bee0cd1131208f44",
+      "replay": "faafedc8757e75eeb958dccff5a0b1ee1ef348c762126c94fd78499c3bd37419"
+    },
+    "src/queue_control.py": {
+      "archive": "3653ef05619bca0ce121d0b5b310cde8a5c3c57075bd71788a06bf2ff8a87b28",
+      "replay": "4b2c80f4cb36462eacf0ed4e80e24d11169433dead349af3aedefc5aeb312dd2"
+    }
+  },
+  "replay_timing_max_of_case_p95_s": {
+    "candidate_p95_s": 0.0562881999999888,
+    "solve_p95_s": 0.0193104050000002
+  },
+  "passed": true
+}

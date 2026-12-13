@@ -1,0 +1,12 @@
+{
+  "cases": 24,
+  "arrivals_per_case": 8401,
+  "station_minutes": 522720,
+  "paired_effect_rows": 320,
+  "diagnostic_days": [
+    18,
+    23
+  ],
+  "passed": true,
+  "daily_sha256": "c2e2c23f79002538daa4b91714150c6c9ccf33bc293c55ab370c93b974afaf17"
+}

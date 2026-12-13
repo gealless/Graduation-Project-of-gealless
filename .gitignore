@@ -14,3 +14,10 @@
 !/实验工程/reports/第5章零反送电对照.md
 !/实验工程/reports/阶段总结_2026-12-11.md
 !/实验工程/reports/figures/
+
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/verify.yml
+!/实验工程/requirements-g0.txt

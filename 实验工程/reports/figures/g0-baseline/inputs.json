@@ -1,0 +1,202 @@
+{
+  "baseline_commit": "8cc1413190b5c733ba21ee16a0c917a60484087f",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.9.23",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pandas": "2.3.3",
+    "torch": "2.8.0",
+    "matplotlib": "3.9.4",
+    "python-dateutil": "2.9.0.post0",
+    "tzdata": "2025.3",
+    "pytz": "2025.2"
+  },
+  "torch_build": "2.8.0+cpu",
+  "local_dependencies": {
+    "CoLT5-attention": "0.11.2",
+    "axial_positional_embedding": "0.3.12",
+    "einops": "0.8.2",
+    "hyper-connections": "0.4.11",
+    "local-attention": "1.11.2",
+    "product_key_memory": "0.3.0",
+    "reformer-pytorch": "1.4.4"
+  },
+  "time_series_library_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+  "inputs": {
+    "data/raw/gentd.csv": {
+      "bytes": 2012418,
+      "sha256": "263fb88f1095f62d360cf89ded8cfc24fa2c5d111c1b16e7aaa9ccbfc4b37d78"
+    },
+    "data/derived/ali_join_pilot_5000.csv": {
+      "bytes": 585536,
+      "sha256": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81"
+    },
+    "data/raw/pai_group_tag_table.tar.gz": {
+      "bytes": 55064781,
+      "sha256": "722fef30b7fb7aa50dabd79155614b5423a9d65cf45a9b26c590d57725423a14"
+    },
+    "data/raw/pai_job_table.tar.gz": {
+      "bytes": 62065432,
+      "sha256": "5aad7f7caac501136d14ed6a48e40546f825d7b0617a3a4f337e2348fe0a6cb0"
+    },
+    "data/raw/pai_task_table.tar.gz": {
+      "bytes": 35514117,
+      "sha256": "cd1d6dc3215d2a8607ccf6b6dd952b5db776df86926c73259fea7c1499ac40e5"
+    },
+    "BurstGPT_1.csv": {
+      "bytes": 5383791,
+      "sha256": "3e77428f07b25f11604c4f90b3cbed53c1803d9f347ebbd257d2ab2145e43d53"
+    },
+    "upstream/Time-Series-Library.tar.gz": {
+      "bytes": 1681438,
+      "sha256": "9e081377ab359cc31145a7e91d0d00018c2c3f1be7495dc6c50f393d9703de91"
+    }
+  },
+  "mit_forecast_inputs": [
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/10047800340911-r4858666-n830961.csv",
+      "expected_bytes": 570784,
+      "file": "10047800340911-r4858666-n830961.csv",
+      "sha256": "75eb319e59910c03d3f4c66b86dcf51e518cd743ba4fc258242457b403e58bd7"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/10351156330246-r7217787-n386398.csv",
+      "expected_bytes": 863144,
+      "file": "10351156330246-r7217787-n386398.csv",
+      "sha256": "42c093380dd803f9d87cbeeca5ec5ef20c3353c853f39afa9134b9c188be828c"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/10811742510981-r1457839-n911952.csv",
+      "expected_bytes": 807932,
+      "file": "10811742510981-r1457839-n911952.csv",
+      "sha256": "835c146435905929ccf876f5bf41e1739cf399964af634c9803d0230508b60fd"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/11136735888072-r9189566-n685852.csv",
+      "expected_bytes": 920275,
+      "file": "11136735888072-r9189566-n685852.csv",
+      "sha256": "922612c84c8f5f2ffc05041ecc7a21246863c3a79edbf393afd729d3d162fd65"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/11883236728485-r8937440-n911952.csv",
+      "expected_bytes": 921954,
+      "file": "11883236728485-r8937440-n911952.csv",
+      "sha256": "c7a32d57194d922656a9408c60677d06b689df6ac9def150c50f5f6841f5f639"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/11952884871735-r7217787-n685852.csv",
+      "expected_bytes": 1953098,
+      "file": "11952884871735-r7217787-n685852.csv",
+      "sha256": "bcd2196a7b44ddfd27f2179dcf20f52ab3a71fbb97a3f736f4c0d71b9a3747e7"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/12080819838745-r9192091-n976057.csv",
+      "expected_bytes": 1539396,
+      "file": "12080819838745-r9192091-n976057.csv",
+      "sha256": "60e68a3e086ea62a6f6ae1e0a52c2863b53b97eea0323597bcdb73aeb2b2fcf6"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/12601623482822-r2652301-n685852.csv",
+      "expected_bytes": 1724863,
+      "file": "12601623482822-r2652301-n685852.csv",
+      "sha256": "3bfef6752bbb7d60085eabf42c112716811068ff80f0cf4b97d7efb511a1e537"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/1335327621652-r4822976-n136082.csv",
+      "expected_bytes": 817568,
+      "file": "1335327621652-r4822976-n136082.csv",
+      "sha256": "e2f1d00c4ff7d77d908feff6fff41a28e3c56ec2768e1ea48d1d1a0785fc0783"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/13399388754028-r6760045-n685852.csv",
+      "expected_bytes": 983075,
+      "file": "13399388754028-r6760045-n685852.csv",
+      "sha256": "4f6046f6fc60fffed74f71799f2a052d50270ffd68617bca89439012ee6599b9"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/13447723440199-r8607415-n386398.csv",
+      "expected_bytes": 1120652,
+      "file": "13447723440199-r8607415-n386398.csv",
+      "sha256": "0f91a3eadaf53acf03f5f17aeb172d9674567895074a0f4a748bacebccb7997e"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/13576052933256-r8607415-n386398.csv",
+      "expected_bytes": 1195863,
+      "file": "13576052933256-r8607415-n386398.csv",
+      "sha256": "b518bb16f206011436bec3233f81773aad46da412eb5c00baadd89d55df33386"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/14353316783133-r3041626-n386398.csv",
+      "expected_bytes": 1807653,
+      "file": "14353316783133-r3041626-n386398.csv",
+      "sha256": "3341e6975cf501206ebff53198d977470f099ceccc9d72eb1ad25a7e6c79d07b"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/14655254381796-r3041626-n911952.csv",
+      "expected_bytes": 601540,
+      "file": "14655254381796-r3041626-n911952.csv",
+      "sha256": "1f8bd8aef1be6f0139b3e1b76b49c410281f800d6e6c39b2b13574da0944411c"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/14836271587784-r7217787-n43543.csv",
+      "expected_bytes": 1472709,
+      "file": "14836271587784-r7217787-n43543.csv",
+      "sha256": "3908c01b5f6a6ce30f6c414bbef4931573acef1d9f2d683d1ac408905eed39d4"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/14926619749591-r8607415-n976057.csv",
+      "expected_bytes": 677587,
+      "file": "14926619749591-r8607415-n976057.csv",
+      "sha256": "fdb7b5d0006991ce5d43a32ad391aea125ba335694ac77f80482bbb792e92690"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/14977727004703-r8333645-n976057.csv",
+      "expected_bytes": 1602395,
+      "file": "14977727004703-r8333645-n976057.csv",
+      "sha256": "8487453756cf54010cddae598af957081f7202a413ba515fe4524d510f13a60f"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/15405232847896-r9192091-n976057.csv",
+      "expected_bytes": 640228,
+      "file": "15405232847896-r9192091-n976057.csv",
+      "sha256": "0b5c9e5a761c452492cbb4013dd0b66fbb9b1794ce03d7c5103d1ed631d83e4c"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/15771483708468-r9535192-n976057.csv",
+      "expected_bytes": 861132,
+      "file": "15771483708468-r9535192-n976057.csv",
+      "sha256": "670e165c350400a865aa82b68b0d0e1c829607f128c676b24cd5dc594dc69bf7"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/16612982159736-r2100214-n976057.csv",
+      "expected_bytes": 543861,
+      "file": "16612982159736-r2100214-n976057.csv",
+      "sha256": "aa3884c919eac47498a36d8893c98afc024fd285cffaf9745a82a6f203cc807f"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/17123670368444-r8642123-n386398.csv",
+      "expected_bytes": 802723,
+      "file": "17123670368444-r8642123-n386398.csv",
+      "sha256": "e61de1ab0828bc69cff6efd5f6cbb1915af4a1771406923aa0b87fff42917abb"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/17155335282856-r2582019-n976057.csv",
+      "expected_bytes": 1181186,
+      "file": "17155335282856-r2582019-n976057.csv",
+      "sha256": "7792646c782624b18c75b40b713dc1a320bb6a1677f58e0240d7d30116407139"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/17482383154528-r3226521-n685852.csv",
+      "expected_bytes": 580033,
+      "file": "17482383154528-r3226521-n685852.csv",
+      "sha256": "f25d2c26a512b985809150ba7a645cd6baf722f40cd4bfb811b5cfcecfe3d149"
+    },
+    {
+      "url": "https://mit-supercloud-dataset.s3.amazonaws.com/datacenter-challenge/202201/gpu/0000/17547441897461-r629115-n830961.csv",
+      "expected_bytes": 1297354,
+      "file": "17547441897461-r629115-n830961.csv",
+      "sha256": "d200207d20ef16bfffb40e66c20b94c0a4fe3b886051e2e36b41759eca2ac743"
+    }
+  ]
+}

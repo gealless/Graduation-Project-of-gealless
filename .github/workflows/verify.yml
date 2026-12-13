@@ -1,0 +1,27 @@
+name: Baseline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: "\u5b9e\u9a8c\u5de5\u7a0b"
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.9'
+      - run: python -m pip install -r requirements-g0.txt
+      - run: python -B -m unittest discover -v
+      - name: Check the archived comparison format
+        run: |
+          foreach ($study in @('duration-pairs','duration-headroom','duration-tracking')) {
+            $archive = "reports/figures/$study"
+            python -B verify_g0.py $archive "reports/figures/g0-baseline/$study"
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
