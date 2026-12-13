@@ -1,0 +1,9 @@
+{
+  "cap_kw": 0.85,
+  "cases": 82,
+  "estimation": "leave_one_development_event_out",
+  "git_sha": "11a78ccabd88c971ace9e03808b40446e7f2433f",
+  "manifest_sha256": "9757df0827c8a01f4c0659460a64715d8967193e9a8c7ca915b1739fb1d1f15c",
+  "split": "development",
+  "workers": 6
+}

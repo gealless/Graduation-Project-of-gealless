@@ -220,7 +220,7 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
                               build_s=timing["build_s"],solve_s=timing["solve_s"],check_s=timing["check_s"],
                               solver_status=timing["solver_status"],fallback=plan is None,
                               plan_validated=optimization and plan is not None,
-                              starts=[(s.key,s.site,s.begin,s.end,s.slots) for s in starts],
-                              plan=[] if plan is None else [(s.key,s.site,s.begin,s.end,s.slots) for s in plan.starts],
+                              starts=[(s.key,s.site,float(s.begin),float(s.end),s.slots) for s in starts],
+                              plan=[] if plan is None else [(s.key,s.site,float(s.begin),float(s.end),s.slots) for s in plan.starts],
                               actions=actions.tolist() if tick else None))
     return list(records.values()), controls, decisions, terminal

@@ -1,6 +1,7 @@
 """Audit paired development results against frozen arrivals and physical accounting."""
 import argparse
 import ast
+import re
 from pathlib import Path
 
 import numpy as np
@@ -27,10 +28,15 @@ def verify(package, run):
         decisions = pd.read_csv(root/"decisions.csv")
         source = inputs[row.event]
         assert set(tasks.task_id) == source.keys() and tasks.task_id.is_unique
-        assert all(source[t.task_id].submit==t.arrival_s for t in tasks.itertuples())
+        assert all(abs(source[t.task_id].submit-t.arrival_s)<=1e-7 for t in tasks.itertuples())
         assert len(steps)==1170 and list(zip(steps.minute,steps.site)) == [(m,s) for m in range(390) for s in range(3)]
-        executed = {key:(site,begin,slots) for d in decisions.starts for key,site,begin,_,slots in ast.literal_eval(d)}
-        assert executed == {t.task_id:(t.site,t.start_s,t.slots) for t in tasks.dropna(subset=["start_s"]).itertuples()}
+        executed = {key:(site,begin,slots) for d in decisions.starts for key,site,begin,_,slots in ast.literal_eval(re.sub(r"np\.float64\(([-+0-9.eE]+)\)", r"\1", d))}
+        expected_starts = {t.task_id:(t.site,t.start_s,t.slots)
+                           for t in tasks.dropna(subset=["start_s"]).itertuples()}
+        assert executed.keys() == expected_starts.keys()
+        for key, (site, begin, slots) in executed.items():
+            want_site, want_begin, want_slots = expected_starts[key]
+            assert site == want_site and slots == want_slots and abs(begin-want_begin)<=1e-7
         for site,g in steps.groupby("site"):
             expected = np.full(390,2*IDLE_GPU_KW)
             edges = {}
