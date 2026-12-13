@@ -1,0 +1,102 @@
+{
+  "BurstGPT_1.csv": {
+    "bytes": 50853373,
+    "sha256": "46fc9480ef0b748ecb2b51d512ff08c196b031782cbe6f78e28044d768e86d5a",
+    "url": "https://codeload.github.com/HPMLL/BurstGPT/zip/8345c824bf744e21692186af2835521ba75e5f6d"
+  },
+  "ali_join_pilot_5000.csv": {
+    "bytes": 585536,
+    "sha256": "6f4f9f7ca2a2bbdbe76e30fa833a7a2f49f4cd882b39013ee723deafd3307f81",
+    "url": "generated:prepare_ali_join.py --limit 5000"
+  },
+  "carbon-edinburgh-1.json": {
+    "bytes": 123970,
+    "sha256": "bed91c6d65fd09ede13c019e72e32e35bd32dd8aceeb45f4dfd5989108ffb362",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-01T00:00Z/2024-01-08T00:00Z/regionid/2"
+  },
+  "carbon-edinburgh-2.json": {
+    "bytes": 123185,
+    "sha256": "cae64b764094d43651cc57208bbb32af5b044f5ea967dfa2bdea2e3f536541d7",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-08T00:00Z/2024-01-15T00:00Z/regionid/2"
+  },
+  "carbon-edinburgh-3.json": {
+    "bytes": 122956,
+    "sha256": "72b3f7cfc647d0b19e5a0c12b5844b5bf3c6995ffe2d4ed2ed48a70df6a3331a",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-15T00:00Z/2024-01-22T00:00Z/regionid/2"
+  },
+  "carbon-edinburgh-4.json": {
+    "bytes": 123603,
+    "sha256": "3882de9a44832f89bbb4e9f01bff1b5a20e247983798b76dc2db72732e684911",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-22T00:00Z/2024-01-29T00:00Z/regionid/2"
+  },
+  "carbon-london-1.json": {
+    "bytes": 123665,
+    "sha256": "11b30a96e21ebe2a3d69b49760528fb31673347a38777339a35f5f89435e2e70",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-01T00:00Z/2024-01-08T00:00Z/regionid/13"
+  },
+  "carbon-london-2.json": {
+    "bytes": 124422,
+    "sha256": "17471226c43e9f4a2fa0a639798017cfaa5f43699d508b55bb7ccf587f368ec4",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-08T00:00Z/2024-01-15T00:00Z/regionid/13"
+  },
+  "carbon-london-3.json": {
+    "bytes": 124442,
+    "sha256": "17673427668855eebdc417cd2ae4611233d543864fed4ed359531e463e4038ea",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-15T00:00Z/2024-01-22T00:00Z/regionid/13"
+  },
+  "carbon-london-4.json": {
+    "bytes": 123886,
+    "sha256": "945925e9bdbe82ef1d759fc8e5d3ebb528ab4079a8a4eb85c22385805c840ac7",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-22T00:00Z/2024-01-29T00:00Z/regionid/13"
+  },
+  "carbon-manchester-1.json": {
+    "bytes": 123945,
+    "sha256": "538d4c30d257c707a0471a5bb243486bb864d5bdeef78986940099078e5bd443",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-01T00:00Z/2024-01-08T00:00Z/regionid/3"
+  },
+  "carbon-manchester-2.json": {
+    "bytes": 123926,
+    "sha256": "4ab15f79c5f2ebdaabb0aed856f60c28d353b424096162679ae4e8b96fb9c633",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-08T00:00Z/2024-01-15T00:00Z/regionid/3"
+  },
+  "carbon-manchester-3.json": {
+    "bytes": 123910,
+    "sha256": "6d54af3106fb2800ef58f5d96b7ab5f6482d758f3c8d081e6897d2e011c89291",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-15T00:00Z/2024-01-22T00:00Z/regionid/3"
+  },
+  "carbon-manchester-4.json": {
+    "bytes": 124099,
+    "sha256": "ead6fcd94c2badbdb07ffe4f8030ab3df97df56909a7e0e9e0826324f760eb32",
+    "url": "https://api.carbonintensity.org.uk/regional/intensity/2024-01-22T00:00Z/2024-01-29T00:00Z/regionid/3"
+  },
+  "gentd.csv": {
+    "bytes": 2012418,
+    "sha256": "263fb88f1095f62d360cf89ded8cfc24fa2c5d111c1b16e7aaa9ccbfc4b37d78",
+    "url": "https://api.github.com/repos/alibaba/clusterdata/git/blobs/db8d3cfaea62e7086aff40e98ab6446619d9e5ce"
+  },
+  "pai_group_tag_table.tar.gz": {
+    "bytes": 55064781,
+    "sha256": "722fef30b7fb7aa50dabd79155614b5423a9d65cf45a9b26c590d57725423a14",
+    "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_group_tag_table.tar.gz"
+  },
+  "pai_job_table.tar.gz": {
+    "bytes": 62065432,
+    "sha256": "5aad7f7caac501136d14ed6a48e40546f825d7b0617a3a4f337e2348fe0a6cb0",
+    "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_job_table.tar.gz"
+  },
+  "pai_task_table.tar.gz": {
+    "bytes": 35514117,
+    "sha256": "cd1d6dc3215d2a8607ccf6b6dd952b5db776df86926c73259fea7c1499ac40e5",
+    "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_task_table.tar.gz"
+  },
+  "price.json": {
+    "bytes": 55598,
+    "sha256": "58cbd1285d35aff52c37690921d0de4ffb545a6d26f7a81ee8015b8a36d578a4",
+    "url": "https://api.neso.energy/api/3/action/datastore_search_sql?sql=SELECT+%22Date%22%2C+%22Delivery+Period%22%2C+%22Price%22+FROM+%224f27eea5-7038-4f73-9740-e3e4ad47c26a%22+WHERE+%22Date%22%3E%3D%272024-01-01%27+AND+%22Date%22%3C%272024-01-29%27+ORDER+BY+%22Date%22%2C+%22Delivery+Period%22"
+  },
+  "weather.json": {
+    "bytes": 53869,
+    "sha256": "d3b72e61ae810fd0ca56fc74bbb79724d7d2322f673712d1d71e5311394b5f48",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5074%2C53.4808%2C55.9533&longitude=-0.1278%2C-2.2426%2C-3.1883&start_date=2024-01-01&end_date=2024-01-28&hourly=temperature_2m%2Crelative_humidity_2m&timezone=UTC"
+  }
+}

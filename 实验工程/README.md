@@ -110,3 +110,5 @@ $run = & $py run.py all
 当前需要的公开数据小样本已到位。M100 未能解析域名，尚未确认可单独下载的机架文件名。正式训练资源等单种子先导测速后决定。
 
 G0 基线的复现命令、输入版本及验收记录见 [G0 基线复现](reports/figures/g0-baseline/README.md)。
+
+G1 的数据获取、划分、正式事件和校验命令见 [G1 数据与实验协议](reports/figures/g1-data-protocol/README.md)。

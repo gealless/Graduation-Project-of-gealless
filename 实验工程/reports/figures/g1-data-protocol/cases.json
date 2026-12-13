@@ -1,0 +1,3922 @@
+[
+  {
+    "cap_kw": null,
+    "case_id": "formal-b31-a47-reference",
+    "event_id": "formal-b31-a47",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b31-a47-30m-0.65kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b31-a47-30m-0.75kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-0.85kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b31-a47-30m-0.95kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b31-a47-30m-1.05kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b31-a47-60m-0.65kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b31-a47-60m-0.75kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-0.85kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b31-a47-60m-0.95kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b31-a47-60m-1.05kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b31-a47-120m-0.65kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b31-a47-120m-0.75kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-0.85kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b31-a47-120m-0.95kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b31-a47-120m-1.05kw",
+    "event_id": "formal-b31-a47",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-no_plan_repair",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-no_thermal_margin",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-no_power_headroom",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-no_deferral",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-30m-no_tracking",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-no_plan_repair",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-no_thermal_margin",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-no_power_headroom",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-no_deferral",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-60m-no_tracking",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-no_plan_repair",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-no_thermal_margin",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-no_power_headroom",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-no_deferral",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-120m-no_tracking",
+    "event_id": "formal-b31-a47",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-hot",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "hot"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-low_soc",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "low_soc"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-inference_burst",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "inference_burst"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-duration_error",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "duration_error"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-consecutive",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "consecutive"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b31-a47-stress-timeout",
+    "event_id": "formal-b31-a47",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "timeout"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b32-a44-reference",
+    "event_id": "formal-b32-a44",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b32-a44-30m-0.65kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b32-a44-30m-0.75kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-0.85kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b32-a44-30m-0.95kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b32-a44-30m-1.05kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b32-a44-60m-0.65kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b32-a44-60m-0.75kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-0.85kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b32-a44-60m-0.95kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b32-a44-60m-1.05kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b32-a44-120m-0.65kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b32-a44-120m-0.75kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-0.85kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b32-a44-120m-0.95kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b32-a44-120m-1.05kw",
+    "event_id": "formal-b32-a44",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-no_plan_repair",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-no_thermal_margin",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-no_power_headroom",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-no_deferral",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-30m-no_tracking",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-no_plan_repair",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-no_thermal_margin",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-no_power_headroom",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-no_deferral",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-60m-no_tracking",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-no_plan_repair",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-no_thermal_margin",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-no_power_headroom",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-no_deferral",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b32-a44-120m-no_tracking",
+    "event_id": "formal-b32-a44",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b30-a63-reference",
+    "event_id": "formal-b30-a63",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b30-a63-30m-0.65kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b30-a63-30m-0.75kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-0.85kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b30-a63-30m-0.95kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b30-a63-30m-1.05kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b30-a63-60m-0.65kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b30-a63-60m-0.75kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-0.85kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b30-a63-60m-0.95kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b30-a63-60m-1.05kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b30-a63-120m-0.65kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b30-a63-120m-0.75kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-0.85kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b30-a63-120m-0.95kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b30-a63-120m-1.05kw",
+    "event_id": "formal-b30-a63",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-no_plan_repair",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-no_thermal_margin",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-no_power_headroom",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-no_deferral",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-30m-no_tracking",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-no_plan_repair",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-no_thermal_margin",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-no_power_headroom",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-no_deferral",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-60m-no_tracking",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-no_plan_repair",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-no_thermal_margin",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-no_power_headroom",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-no_deferral",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b30-a63-120m-no_tracking",
+    "event_id": "formal-b30-a63",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b47-a51-reference",
+    "event_id": "formal-b47-a51",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b47-a51-30m-0.65kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b47-a51-30m-0.75kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-0.85kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b47-a51-30m-0.95kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b47-a51-30m-1.05kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b47-a51-60m-0.65kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b47-a51-60m-0.75kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-0.85kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b47-a51-60m-0.95kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b47-a51-60m-1.05kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b47-a51-120m-0.65kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b47-a51-120m-0.75kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-0.85kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b47-a51-120m-0.95kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b47-a51-120m-1.05kw",
+    "event_id": "formal-b47-a51",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-no_plan_repair",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-no_thermal_margin",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-no_power_headroom",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-no_deferral",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-30m-no_tracking",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-no_plan_repair",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-no_thermal_margin",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-no_power_headroom",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-no_deferral",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-60m-no_tracking",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-no_plan_repair",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-no_thermal_margin",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-no_power_headroom",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-no_deferral",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b47-a51-120m-no_tracking",
+    "event_id": "formal-b47-a51",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b36-a71-reference",
+    "event_id": "formal-b36-a71",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b36-a71-30m-0.65kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b36-a71-30m-0.75kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-0.85kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b36-a71-30m-0.95kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b36-a71-30m-1.05kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b36-a71-60m-0.65kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b36-a71-60m-0.75kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-0.85kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b36-a71-60m-0.95kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b36-a71-60m-1.05kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b36-a71-120m-0.65kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b36-a71-120m-0.75kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-0.85kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b36-a71-120m-0.95kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b36-a71-120m-1.05kw",
+    "event_id": "formal-b36-a71",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-no_plan_repair",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-no_thermal_margin",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-no_power_headroom",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-no_deferral",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-30m-no_tracking",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-no_plan_repair",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-no_thermal_margin",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-no_power_headroom",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-no_deferral",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-60m-no_tracking",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-no_plan_repair",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-no_thermal_margin",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-no_power_headroom",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-no_deferral",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-120m-no_tracking",
+    "event_id": "formal-b36-a71",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-hot",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "hot"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-low_soc",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "low_soc"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-inference_burst",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "inference_burst"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-duration_error",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "duration_error"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-consecutive",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "consecutive"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b36-a71-stress-timeout",
+    "event_id": "formal-b36-a71",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "timeout"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b34-a70-reference",
+    "event_id": "formal-b34-a70",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b34-a70-30m-0.65kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b34-a70-30m-0.75kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-0.85kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b34-a70-30m-0.95kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b34-a70-30m-1.05kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b34-a70-60m-0.65kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b34-a70-60m-0.75kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-0.85kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b34-a70-60m-0.95kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b34-a70-60m-1.05kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b34-a70-120m-0.65kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b34-a70-120m-0.75kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-0.85kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b34-a70-120m-0.95kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b34-a70-120m-1.05kw",
+    "event_id": "formal-b34-a70",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-no_plan_repair",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-no_thermal_margin",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-no_power_headroom",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-no_deferral",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-30m-no_tracking",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-no_plan_repair",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-no_thermal_margin",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-no_power_headroom",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-no_deferral",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-60m-no_tracking",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-no_plan_repair",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-no_thermal_margin",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-no_power_headroom",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-no_deferral",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b34-a70-120m-no_tracking",
+    "event_id": "formal-b34-a70",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b24-a73-reference",
+    "event_id": "formal-b24-a73",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b24-a73-30m-0.65kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b24-a73-30m-0.75kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-0.85kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b24-a73-30m-0.95kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b24-a73-30m-1.05kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b24-a73-60m-0.65kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b24-a73-60m-0.75kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-0.85kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b24-a73-60m-0.95kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b24-a73-60m-1.05kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b24-a73-120m-0.65kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b24-a73-120m-0.75kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-0.85kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b24-a73-120m-0.95kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b24-a73-120m-1.05kw",
+    "event_id": "formal-b24-a73",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-no_plan_repair",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-no_thermal_margin",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-no_power_headroom",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-no_deferral",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-30m-no_tracking",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-no_plan_repair",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-no_thermal_margin",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-no_power_headroom",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-no_deferral",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-60m-no_tracking",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-no_plan_repair",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-no_thermal_margin",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-no_power_headroom",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-no_deferral",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b24-a73-120m-no_tracking",
+    "event_id": "formal-b24-a73",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b54-a55-reference",
+    "event_id": "formal-b54-a55",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b54-a55-30m-0.65kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b54-a55-30m-0.75kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-0.85kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b54-a55-30m-0.95kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b54-a55-30m-1.05kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b54-a55-60m-0.65kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b54-a55-60m-0.75kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-0.85kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b54-a55-60m-0.95kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b54-a55-60m-1.05kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b54-a55-120m-0.65kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b54-a55-120m-0.75kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-0.85kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b54-a55-120m-0.95kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b54-a55-120m-1.05kw",
+    "event_id": "formal-b54-a55",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-no_plan_repair",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-no_thermal_margin",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-no_power_headroom",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-no_deferral",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-30m-no_tracking",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-no_plan_repair",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-no_thermal_margin",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-no_power_headroom",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-no_deferral",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-60m-no_tracking",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-no_plan_repair",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-no_thermal_margin",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-no_power_headroom",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-no_deferral",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b54-a55-120m-no_tracking",
+    "event_id": "formal-b54-a55",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b44-a56-reference",
+    "event_id": "formal-b44-a56",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b44-a56-30m-0.65kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b44-a56-30m-0.75kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-0.85kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b44-a56-30m-0.95kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b44-a56-30m-1.05kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b44-a56-60m-0.65kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b44-a56-60m-0.75kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-0.85kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b44-a56-60m-0.95kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b44-a56-60m-1.05kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b44-a56-120m-0.65kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b44-a56-120m-0.75kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-0.85kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b44-a56-120m-0.95kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b44-a56-120m-1.05kw",
+    "event_id": "formal-b44-a56",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-no_plan_repair",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-no_thermal_margin",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-no_power_headroom",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-no_deferral",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-30m-no_tracking",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-no_plan_repair",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-no_thermal_margin",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-no_power_headroom",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-no_deferral",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-60m-no_tracking",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-no_plan_repair",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-no_thermal_margin",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-no_power_headroom",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-no_deferral",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-120m-no_tracking",
+    "event_id": "formal-b44-a56",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-hot",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "hot"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-low_soc",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "low_soc"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-inference_burst",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "inference_burst"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-duration_error",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "duration_error"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-consecutive",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "consecutive"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b44-a56-stress-timeout",
+    "event_id": "formal-b44-a56",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "timeout"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b23-a60-reference",
+    "event_id": "formal-b23-a60",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b23-a60-30m-0.65kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b23-a60-30m-0.75kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-0.85kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b23-a60-30m-0.95kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b23-a60-30m-1.05kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b23-a60-60m-0.65kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b23-a60-60m-0.75kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-0.85kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b23-a60-60m-0.95kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b23-a60-60m-1.05kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b23-a60-120m-0.65kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b23-a60-120m-0.75kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-0.85kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b23-a60-120m-0.95kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b23-a60-120m-1.05kw",
+    "event_id": "formal-b23-a60",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-no_plan_repair",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-no_thermal_margin",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-no_power_headroom",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-no_deferral",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-30m-no_tracking",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-no_plan_repair",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-no_thermal_margin",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-no_power_headroom",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-no_deferral",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-60m-no_tracking",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-no_plan_repair",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-no_thermal_margin",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-no_power_headroom",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-no_deferral",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b23-a60-120m-no_tracking",
+    "event_id": "formal-b23-a60",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b28-a57-reference",
+    "event_id": "formal-b28-a57",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b28-a57-30m-0.65kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b28-a57-30m-0.75kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-0.85kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b28-a57-30m-0.95kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b28-a57-30m-1.05kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b28-a57-60m-0.65kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b28-a57-60m-0.75kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-0.85kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b28-a57-60m-0.95kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b28-a57-60m-1.05kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b28-a57-120m-0.65kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b28-a57-120m-0.75kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-0.85kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b28-a57-120m-0.95kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b28-a57-120m-1.05kw",
+    "event_id": "formal-b28-a57",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-no_plan_repair",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-no_thermal_margin",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-no_power_headroom",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-no_deferral",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-30m-no_tracking",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-no_plan_repair",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-no_thermal_margin",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-no_power_headroom",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-no_deferral",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-60m-no_tracking",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-no_plan_repair",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-no_thermal_margin",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-no_power_headroom",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-no_deferral",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b28-a57-120m-no_tracking",
+    "event_id": "formal-b28-a57",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b33-a45-reference",
+    "event_id": "formal-b33-a45",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b33-a45-30m-0.65kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b33-a45-30m-0.75kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-0.85kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b33-a45-30m-0.95kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b33-a45-30m-1.05kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b33-a45-60m-0.65kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b33-a45-60m-0.75kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-0.85kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b33-a45-60m-0.95kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b33-a45-60m-1.05kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b33-a45-120m-0.65kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b33-a45-120m-0.75kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-0.85kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b33-a45-120m-0.95kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b33-a45-120m-1.05kw",
+    "event_id": "formal-b33-a45",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-no_plan_repair",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-no_thermal_margin",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-no_power_headroom",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-no_deferral",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-30m-no_tracking",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-no_plan_repair",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-no_thermal_margin",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-no_power_headroom",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-no_deferral",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-60m-no_tracking",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-no_plan_repair",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-no_thermal_margin",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-no_power_headroom",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-no_deferral",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b33-a45-120m-no_tracking",
+    "event_id": "formal-b33-a45",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b48-a59-reference",
+    "event_id": "formal-b48-a59",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b48-a59-30m-0.65kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b48-a59-30m-0.75kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-0.85kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b48-a59-30m-0.95kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b48-a59-30m-1.05kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b48-a59-60m-0.65kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b48-a59-60m-0.75kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-0.85kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b48-a59-60m-0.95kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b48-a59-60m-1.05kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b48-a59-120m-0.65kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b48-a59-120m-0.75kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-0.85kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b48-a59-120m-0.95kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b48-a59-120m-1.05kw",
+    "event_id": "formal-b48-a59",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-no_plan_repair",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-no_thermal_margin",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-no_power_headroom",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-no_deferral",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-30m-no_tracking",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-no_plan_repair",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-no_thermal_margin",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-no_power_headroom",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-no_deferral",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-60m-no_tracking",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-no_plan_repair",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-no_thermal_margin",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-no_power_headroom",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-no_deferral",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-120m-no_tracking",
+    "event_id": "formal-b48-a59",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-hot",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "hot"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-low_soc",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "low_soc"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-inference_burst",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "inference_burst"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-duration_error",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "duration_error"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-consecutive",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "consecutive"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b48-a59-stress-timeout",
+    "event_id": "formal-b48-a59",
+    "kind": "stress",
+    "response_minutes": 60,
+    "variant": "timeout"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b20-a61-reference",
+    "event_id": "formal-b20-a61",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b20-a61-30m-0.65kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b20-a61-30m-0.75kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-0.85kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b20-a61-30m-0.95kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b20-a61-30m-1.05kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b20-a61-60m-0.65kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b20-a61-60m-0.75kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-0.85kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b20-a61-60m-0.95kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b20-a61-60m-1.05kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b20-a61-120m-0.65kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b20-a61-120m-0.75kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-0.85kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b20-a61-120m-0.95kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b20-a61-120m-1.05kw",
+    "event_id": "formal-b20-a61",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-no_plan_repair",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-no_thermal_margin",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-no_power_headroom",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-no_deferral",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-30m-no_tracking",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-no_plan_repair",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-no_thermal_margin",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-no_power_headroom",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-no_deferral",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-60m-no_tracking",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-no_plan_repair",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-no_thermal_margin",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-no_power_headroom",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-no_deferral",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b20-a61-120m-no_tracking",
+    "event_id": "formal-b20-a61",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b41-a54-reference",
+    "event_id": "formal-b41-a54",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b41-a54-30m-0.65kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b41-a54-30m-0.75kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-0.85kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b41-a54-30m-0.95kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b41-a54-30m-1.05kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b41-a54-60m-0.65kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b41-a54-60m-0.75kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-0.85kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b41-a54-60m-0.95kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b41-a54-60m-1.05kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b41-a54-120m-0.65kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b41-a54-120m-0.75kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-0.85kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b41-a54-120m-0.95kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b41-a54-120m-1.05kw",
+    "event_id": "formal-b41-a54",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-no_plan_repair",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-no_thermal_margin",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-no_power_headroom",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-no_deferral",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-30m-no_tracking",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-no_plan_repair",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-no_thermal_margin",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-no_power_headroom",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-no_deferral",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-60m-no_tracking",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-no_plan_repair",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-no_thermal_margin",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-no_power_headroom",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-no_deferral",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b41-a54-120m-no_tracking",
+    "event_id": "formal-b41-a54",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": null,
+    "case_id": "formal-b21-a65-reference",
+    "event_id": "formal-b21-a65",
+    "kind": "reference",
+    "method": "local",
+    "response_minutes": 0
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b21-a65-30m-0.65kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b21-a65-30m-0.75kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-0.85kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b21-a65-30m-0.95kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b21-a65-30m-1.05kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 30
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b21-a65-60m-0.65kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b21-a65-60m-0.75kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-0.85kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b21-a65-60m-0.95kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b21-a65-60m-1.05kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 60
+  },
+  {
+    "cap_kw": 0.65,
+    "case_id": "formal-b21-a65-120m-0.65kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.75,
+    "case_id": "formal-b21-a65-120m-0.75kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-0.85kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.95,
+    "case_id": "formal-b21-a65-120m-0.95kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 1.05,
+    "case_id": "formal-b21-a65-120m-1.05kw",
+    "event_id": "formal-b21-a65",
+    "kind": "primary",
+    "response_minutes": 120
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-no_plan_repair",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-no_thermal_margin",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-no_power_headroom",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-no_deferral",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-30m-no_tracking",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 30,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-no_plan_repair",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-no_thermal_margin",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-no_power_headroom",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-no_deferral",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-60m-no_tracking",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 60,
+    "variant": "no_tracking"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-no_plan_repair",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_plan_repair"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-no_thermal_margin",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_thermal_margin"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-no_power_headroom",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_power_headroom"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-no_deferral",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_deferral"
+  },
+  {
+    "cap_kw": 0.85,
+    "case_id": "formal-b21-a65-120m-no_tracking",
+    "event_id": "formal-b21-a65",
+    "kind": "ablation",
+    "response_minutes": 120,
+    "variant": "no_tracking"
+  }
+]

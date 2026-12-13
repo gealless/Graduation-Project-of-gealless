@@ -21,3 +21,4 @@
 /.github/workflows/*
 !/.github/workflows/verify.yml
 !/实验工程/requirements-g0.txt
+!/.gitattributes
