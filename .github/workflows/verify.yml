@@ -25,3 +25,4 @@ jobs:
             python -B verify_g0.py $archive "reports/figures/g0-baseline/$study"
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }
+      - run: python -B verify_g1.py

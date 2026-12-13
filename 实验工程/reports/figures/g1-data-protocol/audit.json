@@ -1,0 +1,4616 @@
+{
+  "batch": {
+    "ambiguous_jobs": 0,
+    "eligible_task_rows": 346557,
+    "invalid_or_outside_runtime_gpu_scope": 522778,
+    "invalid_submit": 3663,
+    "job_outside_pool_or_unmatched": 27729,
+    "job_rows": 1055501,
+    "not_terminated": 363986,
+    "retained_jobs": 336508,
+    "task_rows": 1261050
+  },
+  "burst": {
+    "eligible": 1214626,
+    "excluded_token_record": 23261,
+    "outside_g1_days": 191850,
+    "rows": 1429737
+  },
+  "burst_daily_all_arrivals": {
+    "10": 91322,
+    "11": 3089,
+    "12": 7269,
+    "13": 5926,
+    "14": 76918,
+    "15": 13307,
+    "16": 22823,
+    "17": 14549,
+    "18": 22757,
+    "19": 36597,
+    "20": 80239,
+    "21": 65591,
+    "22": 23705,
+    "23": 31336,
+    "24": 8715,
+    "25": 3972,
+    "26": 3906,
+    "27": 14834,
+    "28": 12782,
+    "29": 22575,
+    "30": 3492,
+    "31": 2127,
+    "32": 10712,
+    "33": 39368,
+    "34": 33958,
+    "35": 37010,
+    "36": 14052,
+    "37": 5570,
+    "38": 2017,
+    "39": 2009,
+    "40": 23069,
+    "41": 47403,
+    "42": 42642,
+    "43": 24684,
+    "44": 31419,
+    "45": 28416,
+    "46": 14634,
+    "47": 7291,
+    "48": 19823,
+    "49": 7594,
+    "50": 10682,
+    "51": 28994,
+    "52": 16865,
+    "53": 7030,
+    "54": 12112,
+    "55": 12748,
+    "56": 41842,
+    "57": 45035,
+    "58": 40705,
+    "59": 62372
+  },
+  "gentd": [
+    {
+      "arrivals": 1,
+      "split": "outside_complete_days",
+      "status": "PENDING"
+    },
+    {
+      "arrivals": 2,
+      "split": "outside_complete_days",
+      "status": "PROCESSING"
+    },
+    {
+      "arrivals": 345,
+      "split": "outside_complete_days",
+      "status": "SUCCEED"
+    },
+    {
+      "arrivals": 75,
+      "split": "test",
+      "status": "FAILED"
+    },
+    {
+      "arrivals": 8,
+      "split": "test",
+      "status": "PENDING"
+    },
+    {
+      "arrivals": 1,
+      "split": "test",
+      "status": "PROCESSING"
+    },
+    {
+      "arrivals": 5988,
+      "split": "test",
+      "status": "SUCCEED"
+    },
+    {
+      "arrivals": 233,
+      "split": "train",
+      "status": "FAILED"
+    },
+    {
+      "arrivals": 9,
+      "split": "train",
+      "status": "PENDING"
+    },
+    {
+      "arrivals": 13677,
+      "split": "train",
+      "status": "SUCCEED"
+    },
+    {
+      "arrivals": 90,
+      "split": "validation",
+      "status": "FAILED"
+    },
+    {
+      "arrivals": 12,
+      "split": "validation",
+      "status": "PENDING"
+    },
+    {
+      "arrivals": 6382,
+      "split": "validation",
+      "status": "SUCCEED"
+    }
+  ],
+  "mit_excluded": [],
+  "uk_coverage": [
+    {
+      "carbon_field": "intensity.forecast",
+      "carbon_half_hours": 1344,
+      "carbon_region": 13,
+      "end_exclusive_utc": "2024-01-29T00:00:00+00:00",
+      "price_hours": 672,
+      "site": "london",
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "weather_hours": 672,
+      "weather_utc_offset_seconds": 0
+    },
+    {
+      "carbon_field": "intensity.forecast",
+      "carbon_half_hours": 1344,
+      "carbon_region": 3,
+      "end_exclusive_utc": "2024-01-29T00:00:00+00:00",
+      "price_hours": 672,
+      "site": "manchester",
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "weather_hours": 672,
+      "weather_utc_offset_seconds": 0
+    },
+    {
+      "carbon_field": "intensity.forecast",
+      "carbon_half_hours": 1344,
+      "carbon_region": 2,
+      "end_exclusive_utc": "2024-01-29T00:00:00+00:00",
+      "price_hours": 672,
+      "site": "edinburgh",
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "weather_hours": 672,
+      "weather_utc_offset_seconds": 0
+    }
+  ],
+  "windows": [
+    {
+      "eligible_before_sampling": 54966,
+      "first_30": 591,
+      "qualified": true,
+      "retained": 6870,
+      "source": "burst",
+      "source_day": 10,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 11523,
+      "first_30": 598,
+      "qualified": true,
+      "retained": 1440,
+      "source": "burst",
+      "source_day": 10,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 422,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 52,
+      "source": "burst",
+      "source_day": 10,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2202,
+      "first_30": 2,
+      "qualified": true,
+      "retained": 275,
+      "source": "burst",
+      "source_day": 10,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 126,
+      "first_30": 1,
+      "qualified": false,
+      "retained": 15,
+      "source": "burst",
+      "source_day": 11,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 62,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 7,
+      "source": "burst",
+      "source_day": 11,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1868,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 233,
+      "source": "burst",
+      "source_day": 11,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 444,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 55,
+      "source": "burst",
+      "source_day": 11,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 205,
+      "first_30": 7,
+      "qualified": false,
+      "retained": 25,
+      "source": "burst",
+      "source_day": 12,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 269,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 33,
+      "source": "burst",
+      "source_day": 12,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 3844,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 480,
+      "source": "burst",
+      "source_day": 12,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 887,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 110,
+      "source": "burst",
+      "source_day": 12,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 2243,
+      "first_30": 80,
+      "qualified": true,
+      "retained": 280,
+      "source": "burst",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 443,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 55,
+      "source": "burst",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1152,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 144,
+      "source": "burst",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 816,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 102,
+      "source": "burst",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 204,
+      "first_30": 8,
+      "qualified": false,
+      "retained": 25,
+      "source": "burst",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 312,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 39,
+      "source": "burst",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 62049,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 7756,
+      "source": "burst",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 8402,
+      "first_30": 138,
+      "qualified": true,
+      "retained": 1050,
+      "source": "burst",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 316,
+      "first_30": 11,
+      "qualified": false,
+      "retained": 39,
+      "source": "burst",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 801,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 100,
+      "source": "burst",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 6353,
+      "first_30": 94,
+      "qualified": true,
+      "retained": 794,
+      "source": "burst",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1814,
+      "first_30": 61,
+      "qualified": true,
+      "retained": 226,
+      "source": "burst",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 2094,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 261,
+      "source": "burst",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 2685,
+      "first_30": 2,
+      "qualified": true,
+      "retained": 335,
+      "source": "burst",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 6486,
+      "first_30": 81,
+      "qualified": true,
+      "retained": 810,
+      "source": "burst",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 5461,
+      "first_30": 397,
+      "qualified": true,
+      "retained": 682,
+      "source": "burst",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 3639,
+      "first_30": 63,
+      "qualified": true,
+      "retained": 454,
+      "source": "burst",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 513,
+      "first_30": 32,
+      "qualified": true,
+      "retained": 64,
+      "source": "burst",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1140,
+      "first_30": 65,
+      "qualified": true,
+      "retained": 142,
+      "source": "burst",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 3985,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 498,
+      "source": "burst",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 3590,
+      "first_30": 66,
+      "qualified": true,
+      "retained": 448,
+      "source": "burst",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 66,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 8,
+      "source": "burst",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1139,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 142,
+      "source": "burst",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 11814,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 1476,
+      "source": "burst",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1193,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 149,
+      "source": "burst",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1394,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 174,
+      "source": "burst",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 10825,
+      "first_30": 230,
+      "qualified": true,
+      "retained": 1353,
+      "source": "burst",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 6446,
+      "first_30": 373,
+      "qualified": true,
+      "retained": 805,
+      "source": "burst",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 10695,
+      "first_30": 218,
+      "qualified": true,
+      "retained": 1336,
+      "source": "burst",
+      "source_day": 20,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 9013,
+      "first_30": 58,
+      "qualified": true,
+      "retained": 1126,
+      "source": "burst",
+      "source_day": 20,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 22462,
+      "first_30": 326,
+      "qualified": true,
+      "retained": 2807,
+      "source": "burst",
+      "source_day": 20,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 19959,
+      "first_30": 206,
+      "qualified": true,
+      "retained": 2494,
+      "source": "burst",
+      "source_day": 20,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 7686,
+      "first_30": 122,
+      "qualified": true,
+      "retained": 960,
+      "source": "burst",
+      "source_day": 21,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 696,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 87,
+      "source": "burst",
+      "source_day": 21,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 4934,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 616,
+      "source": "burst",
+      "source_day": 21,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 36766,
+      "first_30": 1613,
+      "qualified": true,
+      "retained": 4595,
+      "source": "burst",
+      "source_day": 21,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 3360,
+      "first_30": 54,
+      "qualified": true,
+      "retained": 420,
+      "source": "burst",
+      "source_day": 22,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 994,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 124,
+      "source": "burst",
+      "source_day": 22,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 3423,
+      "first_30": 63,
+      "qualified": true,
+      "retained": 427,
+      "source": "burst",
+      "source_day": 22,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 7850,
+      "first_30": 31,
+      "qualified": true,
+      "retained": 981,
+      "source": "burst",
+      "source_day": 22,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 4750,
+      "first_30": 49,
+      "qualified": true,
+      "retained": 593,
+      "source": "burst",
+      "source_day": 23,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1044,
+      "first_30": 33,
+      "qualified": true,
+      "retained": 130,
+      "source": "burst",
+      "source_day": 23,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 10448,
+      "first_30": 46,
+      "qualified": true,
+      "retained": 1306,
+      "source": "burst",
+      "source_day": 23,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 10834,
+      "first_30": 203,
+      "qualified": true,
+      "retained": 1354,
+      "source": "burst",
+      "source_day": 23,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 6946,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 868,
+      "source": "burst",
+      "source_day": 24,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 80,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 10,
+      "source": "burst",
+      "source_day": 24,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 264,
+      "first_30": 3,
+      "qualified": false,
+      "retained": 33,
+      "source": "burst",
+      "source_day": 24,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 780,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 97,
+      "source": "burst",
+      "source_day": 24,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 70,
+      "first_30": 4,
+      "qualified": false,
+      "retained": 8,
+      "source": "burst",
+      "source_day": 25,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 85,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 10,
+      "source": "burst",
+      "source_day": 25,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 645,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 80,
+      "source": "burst",
+      "source_day": 25,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2048,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 256,
+      "source": "burst",
+      "source_day": 25,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 314,
+      "first_30": 21,
+      "qualified": false,
+      "retained": 39,
+      "source": "burst",
+      "source_day": 26,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 365,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 45,
+      "source": "burst",
+      "source_day": 26,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 911,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 113,
+      "source": "burst",
+      "source_day": 26,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1213,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 151,
+      "source": "burst",
+      "source_day": 26,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 180,
+      "first_30": 3,
+      "qualified": false,
+      "retained": 22,
+      "source": "burst",
+      "source_day": 27,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 435,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 54,
+      "source": "burst",
+      "source_day": 27,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 7171,
+      "first_30": 25,
+      "qualified": true,
+      "retained": 896,
+      "source": "burst",
+      "source_day": 27,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 5233,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 654,
+      "source": "burst",
+      "source_day": 27,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 257,
+      "first_30": 8,
+      "qualified": false,
+      "retained": 32,
+      "source": "burst",
+      "source_day": 28,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 263,
+      "first_30": 1,
+      "qualified": false,
+      "retained": 32,
+      "source": "burst",
+      "source_day": 28,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 6267,
+      "first_30": 60,
+      "qualified": true,
+      "retained": 783,
+      "source": "burst",
+      "source_day": 28,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2371,
+      "first_30": 105,
+      "qualified": true,
+      "retained": 296,
+      "source": "burst",
+      "source_day": 28,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 100,
+      "first_30": 2,
+      "qualified": false,
+      "retained": 12,
+      "source": "burst",
+      "source_day": 29,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 344,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 43,
+      "source": "burst",
+      "source_day": 29,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 12479,
+      "first_30": 89,
+      "qualified": true,
+      "retained": 1559,
+      "source": "burst",
+      "source_day": 29,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 3644,
+      "first_30": 69,
+      "qualified": true,
+      "retained": 455,
+      "source": "burst",
+      "source_day": 29,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 439,
+      "first_30": 38,
+      "qualified": true,
+      "retained": 54,
+      "source": "burst",
+      "source_day": 30,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 320,
+      "first_30": 1,
+      "qualified": false,
+      "retained": 40,
+      "source": "burst",
+      "source_day": 30,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 896,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 112,
+      "source": "burst",
+      "source_day": 30,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 472,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 59,
+      "source": "burst",
+      "source_day": 30,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 74,
+      "first_30": 5,
+      "qualified": false,
+      "retained": 9,
+      "source": "burst",
+      "source_day": 31,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 101,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 12,
+      "source": "burst",
+      "source_day": 31,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 744,
+      "first_30": 2,
+      "qualified": true,
+      "retained": 93,
+      "source": "burst",
+      "source_day": 31,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 644,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 80,
+      "source": "burst",
+      "source_day": 31,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 594,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 74,
+      "source": "burst",
+      "source_day": 32,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 148,
+      "first_30": 1,
+      "qualified": false,
+      "retained": 18,
+      "source": "burst",
+      "source_day": 32,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 6856,
+      "first_30": 84,
+      "qualified": true,
+      "retained": 857,
+      "source": "burst",
+      "source_day": 32,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 900,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 112,
+      "source": "burst",
+      "source_day": 32,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 169,
+      "first_30": 2,
+      "qualified": false,
+      "retained": 21,
+      "source": "burst",
+      "source_day": 33,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 305,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 38,
+      "source": "burst",
+      "source_day": 33,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 18741,
+      "first_30": 361,
+      "qualified": true,
+      "retained": 2342,
+      "source": "burst",
+      "source_day": 33,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 7701,
+      "first_30": 125,
+      "qualified": true,
+      "retained": 962,
+      "source": "burst",
+      "source_day": 33,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 947,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 118,
+      "source": "burst",
+      "source_day": 34,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 244,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 30,
+      "source": "burst",
+      "source_day": 34,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 13512,
+      "first_30": 334,
+      "qualified": true,
+      "retained": 1689,
+      "source": "burst",
+      "source_day": 34,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 9604,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 1200,
+      "source": "burst",
+      "source_day": 34,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 5514,
+      "first_30": 69,
+      "qualified": true,
+      "retained": 689,
+      "source": "burst",
+      "source_day": 35,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 2547,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 318,
+      "source": "burst",
+      "source_day": 35,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 8907,
+      "first_30": 263,
+      "qualified": true,
+      "retained": 1113,
+      "source": "burst",
+      "source_day": 35,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 4800,
+      "first_30": 196,
+      "qualified": true,
+      "retained": 600,
+      "source": "burst",
+      "source_day": 35,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 638,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 79,
+      "source": "burst",
+      "source_day": 36,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 638,
+      "first_30": 1,
+      "qualified": true,
+      "retained": 79,
+      "source": "burst",
+      "source_day": 36,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 8832,
+      "first_30": 615,
+      "qualified": true,
+      "retained": 1104,
+      "source": "burst",
+      "source_day": 36,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2392,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 299,
+      "source": "burst",
+      "source_day": 36,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 181,
+      "first_30": 5,
+      "qualified": false,
+      "retained": 22,
+      "source": "burst",
+      "source_day": 37,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 254,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 31,
+      "source": "burst",
+      "source_day": 37,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1459,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 182,
+      "source": "burst",
+      "source_day": 37,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2699,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 337,
+      "source": "burst",
+      "source_day": 37,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 125,
+      "first_30": 1,
+      "qualified": false,
+      "retained": 15,
+      "source": "burst",
+      "source_day": 38,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 114,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 14,
+      "source": "burst",
+      "source_day": 38,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 758,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 94,
+      "source": "burst",
+      "source_day": 38,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 485,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 60,
+      "source": "burst",
+      "source_day": 38,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 165,
+      "first_30": 5,
+      "qualified": false,
+      "retained": 20,
+      "source": "burst",
+      "source_day": 39,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 65,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 8,
+      "source": "burst",
+      "source_day": 39,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 451,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 56,
+      "source": "burst",
+      "source_day": 39,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 645,
+      "first_30": 19,
+      "qualified": true,
+      "retained": 80,
+      "source": "burst",
+      "source_day": 39,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 181,
+      "first_30": 8,
+      "qualified": false,
+      "retained": 22,
+      "source": "burst",
+      "source_day": 40,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 217,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 27,
+      "source": "burst",
+      "source_day": 40,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 4867,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 608,
+      "source": "burst",
+      "source_day": 40,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 10841,
+      "first_30": 141,
+      "qualified": true,
+      "retained": 1355,
+      "source": "burst",
+      "source_day": 40,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 12049,
+      "first_30": 109,
+      "qualified": true,
+      "retained": 1506,
+      "source": "burst",
+      "source_day": 41,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1145,
+      "first_30": 1,
+      "qualified": true,
+      "retained": 143,
+      "source": "burst",
+      "source_day": 41,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 12870,
+      "first_30": 495,
+      "qualified": true,
+      "retained": 1608,
+      "source": "burst",
+      "source_day": 41,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1673,
+      "first_30": 44,
+      "qualified": true,
+      "retained": 209,
+      "source": "burst",
+      "source_day": 41,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 5401,
+      "first_30": 67,
+      "qualified": true,
+      "retained": 675,
+      "source": "burst",
+      "source_day": 42,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 304,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 38,
+      "source": "burst",
+      "source_day": 42,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 17005,
+      "first_30": 152,
+      "qualified": true,
+      "retained": 2125,
+      "source": "burst",
+      "source_day": 42,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 8068,
+      "first_30": 248,
+      "qualified": true,
+      "retained": 1008,
+      "source": "burst",
+      "source_day": 42,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1705,
+      "first_30": 108,
+      "qualified": true,
+      "retained": 213,
+      "source": "burst",
+      "source_day": 43,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 3178,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 397,
+      "source": "burst",
+      "source_day": 43,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1403,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 175,
+      "source": "burst",
+      "source_day": 43,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 4388,
+      "first_30": 74,
+      "qualified": true,
+      "retained": 548,
+      "source": "burst",
+      "source_day": 43,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 604,
+      "first_30": 40,
+      "qualified": true,
+      "retained": 75,
+      "source": "burst",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 234,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 29,
+      "source": "burst",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 15330,
+      "first_30": 194,
+      "qualified": true,
+      "retained": 1916,
+      "source": "burst",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 11290,
+      "first_30": 185,
+      "qualified": true,
+      "retained": 1411,
+      "source": "burst",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 5386,
+      "first_30": 343,
+      "qualified": true,
+      "retained": 673,
+      "source": "burst",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 72,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 9,
+      "source": "burst",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 12817,
+      "first_30": 32,
+      "qualified": true,
+      "retained": 1602,
+      "source": "burst",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 3129,
+      "first_30": 145,
+      "qualified": true,
+      "retained": 391,
+      "source": "burst",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 812,
+      "first_30": 83,
+      "qualified": true,
+      "retained": 101,
+      "source": "burst",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1777,
+      "first_30": 1,
+      "qualified": true,
+      "retained": 222,
+      "source": "burst",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 5006,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 625,
+      "source": "burst",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1921,
+      "first_30": 42,
+      "qualified": true,
+      "retained": 240,
+      "source": "burst",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 161,
+      "first_30": 4,
+      "qualified": false,
+      "retained": 20,
+      "source": "burst",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 258,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 32,
+      "source": "burst",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 704,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 88,
+      "source": "burst",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 602,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 75,
+      "source": "burst",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 6129,
+      "first_30": 222,
+      "qualified": true,
+      "retained": 766,
+      "source": "burst",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 247,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 30,
+      "source": "burst",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 712,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 89,
+      "source": "burst",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 7307,
+      "first_30": 153,
+      "qualified": true,
+      "retained": 913,
+      "source": "burst",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 353,
+      "first_30": 32,
+      "qualified": false,
+      "retained": 44,
+      "source": "burst",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 345,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 43,
+      "source": "burst",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 3137,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 392,
+      "source": "burst",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1435,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 179,
+      "source": "burst",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 241,
+      "first_30": 4,
+      "qualified": false,
+      "retained": 30,
+      "source": "burst",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 511,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 63,
+      "source": "burst",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 4668,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 583,
+      "source": "burst",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2564,
+      "first_30": 54,
+      "qualified": true,
+      "retained": 320,
+      "source": "burst",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 2306,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 288,
+      "source": "burst",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 934,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 116,
+      "source": "burst",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 8026,
+      "first_30": 776,
+      "qualified": true,
+      "retained": 1003,
+      "source": "burst",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2976,
+      "first_30": 111,
+      "qualified": true,
+      "retained": 372,
+      "source": "burst",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 93,
+      "first_30": 3,
+      "qualified": false,
+      "retained": 11,
+      "source": "burst",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 51,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 6,
+      "source": "burst",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 2934,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 366,
+      "source": "burst",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 5357,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 669,
+      "source": "burst",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 5652,
+      "first_30": 165,
+      "qualified": true,
+      "retained": 706,
+      "source": "burst",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 148,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 18,
+      "source": "burst",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 332,
+      "first_30": 3,
+      "qualified": false,
+      "retained": 41,
+      "source": "burst",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 425,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 53,
+      "source": "burst",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 89,
+      "first_30": 2,
+      "qualified": false,
+      "retained": 11,
+      "source": "burst",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 165,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 20,
+      "source": "burst",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1785,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 223,
+      "source": "burst",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 7759,
+      "first_30": 41,
+      "qualified": true,
+      "retained": 969,
+      "source": "burst",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1699,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 212,
+      "source": "burst",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 839,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 104,
+      "source": "burst",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 2940,
+      "first_30": 2,
+      "qualified": true,
+      "retained": 367,
+      "source": "burst",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 3363,
+      "first_30": 68,
+      "qualified": true,
+      "retained": 420,
+      "source": "burst",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 6950,
+      "first_30": 54,
+      "qualified": true,
+      "retained": 868,
+      "source": "burst",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 3258,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 407,
+      "source": "burst",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 7856,
+      "first_30": 139,
+      "qualified": true,
+      "retained": 982,
+      "source": "burst",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 14784,
+      "first_30": 186,
+      "qualified": true,
+      "retained": 1848,
+      "source": "burst",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 7538,
+      "first_30": 41,
+      "qualified": true,
+      "retained": 942,
+      "source": "burst",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 9448,
+      "first_30": 296,
+      "qualified": true,
+      "retained": 1181,
+      "source": "burst",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 10934,
+      "first_30": 99,
+      "qualified": true,
+      "retained": 1366,
+      "source": "burst",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 7847,
+      "first_30": 211,
+      "qualified": true,
+      "retained": 980,
+      "source": "burst",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 11602,
+      "first_30": 87,
+      "qualified": true,
+      "retained": 1450,
+      "source": "burst",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 7422,
+      "first_30": 223,
+      "qualified": true,
+      "retained": 927,
+      "source": "burst",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 9024,
+      "first_30": 120,
+      "qualified": true,
+      "retained": 1128,
+      "source": "burst",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2409,
+      "first_30": 177,
+      "qualified": true,
+      "retained": 301,
+      "source": "burst",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 4460,
+      "first_30": 35,
+      "qualified": true,
+      "retained": 557,
+      "source": "burst",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 7177,
+      "first_30": 0,
+      "qualified": false,
+      "retained": 897,
+      "source": "burst",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 22841,
+      "first_30": 187,
+      "qualified": true,
+      "retained": 2855,
+      "source": "burst",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 15139,
+      "first_30": 159,
+      "qualified": true,
+      "retained": 1892,
+      "source": "burst",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 818,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 102,
+      "source": "ali",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1094,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 136,
+      "source": "ali",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1011,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 126,
+      "source": "ali",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 804,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 100,
+      "source": "ali",
+      "source_day": 13,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 845,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 105,
+      "source": "ali",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1134,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 141,
+      "source": "ali",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 954,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 119,
+      "source": "ali",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1637,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 204,
+      "source": "ali",
+      "source_day": 14,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 885,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1094,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 136,
+      "source": "ali",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 951,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 118,
+      "source": "ali",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1425,
+      "first_30": 36,
+      "qualified": true,
+      "retained": 178,
+      "source": "ali",
+      "source_day": 15,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 816,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 102,
+      "source": "ali",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 991,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 123,
+      "source": "ali",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 620,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 77,
+      "source": "ali",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 726,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 90,
+      "source": "ali",
+      "source_day": 16,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 816,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 102,
+      "source": "ali",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 937,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 117,
+      "source": "ali",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 582,
+      "first_30": 1,
+      "qualified": true,
+      "retained": 72,
+      "source": "ali",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 858,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 107,
+      "source": "ali",
+      "source_day": 17,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 799,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 99,
+      "source": "ali",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1135,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 141,
+      "source": "ali",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1480,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 185,
+      "source": "ali",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1470,
+      "first_30": 70,
+      "qualified": true,
+      "retained": 183,
+      "source": "ali",
+      "source_day": 18,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 759,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 94,
+      "source": "ali",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 660,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 82,
+      "source": "ali",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1525,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 190,
+      "source": "ali",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1328,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 166,
+      "source": "ali",
+      "source_day": 19,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 617,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 77,
+      "source": "ali",
+      "source_day": 20,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 725,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 90,
+      "source": "ali",
+      "source_day": 20,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 890,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 111,
+      "source": "ali",
+      "source_day": 20,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1094,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 136,
+      "source": "ali",
+      "source_day": 20,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 731,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 91,
+      "source": "ali",
+      "source_day": 21,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 946,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 118,
+      "source": "ali",
+      "source_day": 21,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1578,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 197,
+      "source": "ali",
+      "source_day": 21,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1242,
+      "first_30": 53,
+      "qualified": true,
+      "retained": 155,
+      "source": "ali",
+      "source_day": 21,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 617,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 77,
+      "source": "ali",
+      "source_day": 22,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 857,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 107,
+      "source": "ali",
+      "source_day": 22,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1015,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 126,
+      "source": "ali",
+      "source_day": 22,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 962,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 120,
+      "source": "ali",
+      "source_day": 22,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 812,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 101,
+      "source": "ali",
+      "source_day": 23,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 944,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 118,
+      "source": "ali",
+      "source_day": 23,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 510,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 63,
+      "source": "ali",
+      "source_day": 23,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 632,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 79,
+      "source": "ali",
+      "source_day": 23,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 660,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 82,
+      "source": "ali",
+      "source_day": 24,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 975,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 121,
+      "source": "ali",
+      "source_day": 24,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 481,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 60,
+      "source": "ali",
+      "source_day": 24,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 940,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 117,
+      "source": "ali",
+      "source_day": 24,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 686,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 85,
+      "source": "ali",
+      "source_day": 25,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 949,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 118,
+      "source": "ali",
+      "source_day": 25,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 965,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 120,
+      "source": "ali",
+      "source_day": 25,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 887,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 25,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 716,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 89,
+      "source": "ali",
+      "source_day": 26,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 844,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 105,
+      "source": "ali",
+      "source_day": 26,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1239,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 154,
+      "source": "ali",
+      "source_day": 26,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1077,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 134,
+      "source": "ali",
+      "source_day": 26,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 618,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 77,
+      "source": "ali",
+      "source_day": 27,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 863,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 107,
+      "source": "ali",
+      "source_day": 27,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 854,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 106,
+      "source": "ali",
+      "source_day": 27,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1037,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 129,
+      "source": "ali",
+      "source_day": 27,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 778,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 97,
+      "source": "ali",
+      "source_day": 28,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 838,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 28,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1154,
+      "first_30": 25,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 28,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1223,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 152,
+      "source": "ali",
+      "source_day": 28,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 800,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 100,
+      "source": "ali",
+      "source_day": 29,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1255,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 156,
+      "source": "ali",
+      "source_day": 29,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1357,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 169,
+      "source": "ali",
+      "source_day": 29,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 632,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 79,
+      "source": "ali",
+      "source_day": 29,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 839,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 30,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 802,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 100,
+      "source": "ali",
+      "source_day": 30,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 740,
+      "first_30": 19,
+      "qualified": true,
+      "retained": 92,
+      "source": "ali",
+      "source_day": 30,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 432,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 54,
+      "source": "ali",
+      "source_day": 30,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 766,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 95,
+      "source": "ali",
+      "source_day": 31,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 796,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 99,
+      "source": "ali",
+      "source_day": 31,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 651,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 81,
+      "source": "ali",
+      "source_day": 31,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 415,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 51,
+      "source": "ali",
+      "source_day": 31,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 902,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 112,
+      "source": "ali",
+      "source_day": 32,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1105,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 138,
+      "source": "ali",
+      "source_day": 32,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1100,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 137,
+      "source": "ali",
+      "source_day": 32,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1043,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 130,
+      "source": "ali",
+      "source_day": 32,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 830,
+      "first_30": 32,
+      "qualified": true,
+      "retained": 103,
+      "source": "ali",
+      "source_day": 33,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 986,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 123,
+      "source": "ali",
+      "source_day": 33,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1439,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 179,
+      "source": "ali",
+      "source_day": 33,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1154,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 33,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 860,
+      "first_30": 39,
+      "qualified": true,
+      "retained": 107,
+      "source": "ali",
+      "source_day": 34,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1019,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 127,
+      "source": "ali",
+      "source_day": 34,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1431,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 178,
+      "source": "ali",
+      "source_day": 34,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 766,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 95,
+      "source": "ali",
+      "source_day": 34,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 884,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 35,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 953,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 119,
+      "source": "ali",
+      "source_day": 35,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1691,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 211,
+      "source": "ali",
+      "source_day": 35,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 843,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 105,
+      "source": "ali",
+      "source_day": 35,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 939,
+      "first_30": 38,
+      "qualified": true,
+      "retained": 117,
+      "source": "ali",
+      "source_day": 36,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 897,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 112,
+      "source": "ali",
+      "source_day": 36,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1345,
+      "first_30": 29,
+      "qualified": true,
+      "retained": 168,
+      "source": "ali",
+      "source_day": 36,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1254,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 156,
+      "source": "ali",
+      "source_day": 36,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 894,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 111,
+      "source": "ali",
+      "source_day": 37,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1054,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 131,
+      "source": "ali",
+      "source_day": 37,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 957,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 119,
+      "source": "ali",
+      "source_day": 37,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 462,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 57,
+      "source": "ali",
+      "source_day": 37,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 763,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 95,
+      "source": "ali",
+      "source_day": 38,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 887,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 38,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 674,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 84,
+      "source": "ali",
+      "source_day": 38,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 686,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 85,
+      "source": "ali",
+      "source_day": 38,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 821,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 102,
+      "source": "ali",
+      "source_day": 39,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 992,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 124,
+      "source": "ali",
+      "source_day": 39,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1804,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 225,
+      "source": "ali",
+      "source_day": 39,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1490,
+      "first_30": 59,
+      "qualified": true,
+      "retained": 186,
+      "source": "ali",
+      "source_day": 39,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 837,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 40,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 897,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 112,
+      "source": "ali",
+      "source_day": 40,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1970,
+      "first_30": 31,
+      "qualified": true,
+      "retained": 246,
+      "source": "ali",
+      "source_day": 40,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 2082,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 260,
+      "source": "ali",
+      "source_day": 40,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 979,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 122,
+      "source": "ali",
+      "source_day": 41,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1472,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 184,
+      "source": "ali",
+      "source_day": 41,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1428,
+      "first_30": 31,
+      "qualified": true,
+      "retained": 178,
+      "source": "ali",
+      "source_day": 41,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1470,
+      "first_30": 41,
+      "qualified": true,
+      "retained": 183,
+      "source": "ali",
+      "source_day": 41,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 993,
+      "first_30": 33,
+      "qualified": true,
+      "retained": 124,
+      "source": "ali",
+      "source_day": 42,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1334,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 166,
+      "source": "ali",
+      "source_day": 42,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1442,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 180,
+      "source": "ali",
+      "source_day": 42,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 948,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 118,
+      "source": "ali",
+      "source_day": 42,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 867,
+      "first_30": 25,
+      "qualified": true,
+      "retained": 108,
+      "source": "ali",
+      "source_day": 43,
+      "split": "development",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1154,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 43,
+      "split": "development",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 715,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 89,
+      "source": "ali",
+      "source_day": 43,
+      "split": "development",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1229,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 153,
+      "source": "ali",
+      "source_day": 43,
+      "split": "development",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 821,
+      "first_30": 22,
+      "qualified": true,
+      "retained": 102,
+      "source": "ali",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1069,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 133,
+      "source": "ali",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 919,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 114,
+      "source": "ali",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 553,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 69,
+      "source": "ali",
+      "source_day": 44,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 782,
+      "first_30": 33,
+      "qualified": true,
+      "retained": 97,
+      "source": "ali",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 564,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 70,
+      "source": "ali",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 883,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 716,
+      "first_30": 4,
+      "qualified": true,
+      "retained": 89,
+      "source": "ali",
+      "source_day": 45,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 855,
+      "first_30": 40,
+      "qualified": true,
+      "retained": 106,
+      "source": "ali",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 838,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1357,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 169,
+      "source": "ali",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1155,
+      "first_30": 22,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 46,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 814,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 101,
+      "source": "ali",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 943,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 117,
+      "source": "ali",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1197,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 149,
+      "source": "ali",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1221,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 152,
+      "source": "ali",
+      "source_day": 47,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1343,
+      "first_30": 35,
+      "qualified": true,
+      "retained": 167,
+      "source": "ali",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 865,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 108,
+      "source": "ali",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1177,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 147,
+      "source": "ali",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 905,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 113,
+      "source": "ali",
+      "source_day": 48,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1301,
+      "first_30": 63,
+      "qualified": true,
+      "retained": 162,
+      "source": "ali",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1221,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 152,
+      "source": "ali",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1004,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 125,
+      "source": "ali",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1355,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 169,
+      "source": "ali",
+      "source_day": 49,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 865,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 108,
+      "source": "ali",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1039,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 129,
+      "source": "ali",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 874,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 109,
+      "source": "ali",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1213,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 151,
+      "source": "ali",
+      "source_day": 50,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 921,
+      "first_30": 32,
+      "qualified": true,
+      "retained": 115,
+      "source": "ali",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 743,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 92,
+      "source": "ali",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 673,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 84,
+      "source": "ali",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 890,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 111,
+      "source": "ali",
+      "source_day": 51,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 771,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 96,
+      "source": "ali",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 671,
+      "first_30": 20,
+      "qualified": true,
+      "retained": 83,
+      "source": "ali",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 534,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 66,
+      "source": "ali",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1258,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 157,
+      "source": "ali",
+      "source_day": 52,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 883,
+      "first_30": 30,
+      "qualified": true,
+      "retained": 110,
+      "source": "ali",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 675,
+      "first_30": 5,
+      "qualified": true,
+      "retained": 84,
+      "source": "ali",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1196,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 149,
+      "source": "ali",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1153,
+      "first_30": 30,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 53,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1019,
+      "first_30": 50,
+      "qualified": true,
+      "retained": 127,
+      "source": "ali",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1236,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 154,
+      "source": "ali",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1631,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 203,
+      "source": "ali",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1064,
+      "first_30": 22,
+      "qualified": true,
+      "retained": 133,
+      "source": "ali",
+      "source_day": 54,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 988,
+      "first_30": 52,
+      "qualified": true,
+      "retained": 123,
+      "source": "ali",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1320,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 165,
+      "source": "ali",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1207,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 150,
+      "source": "ali",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1349,
+      "first_30": 31,
+      "qualified": true,
+      "retained": 168,
+      "source": "ali",
+      "source_day": 55,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1034,
+      "first_30": 40,
+      "qualified": true,
+      "retained": 129,
+      "source": "ali",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1894,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 236,
+      "source": "ali",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1419,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 177,
+      "source": "ali",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1552,
+      "first_30": 41,
+      "qualified": true,
+      "retained": 194,
+      "source": "ali",
+      "source_day": 56,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1477,
+      "first_30": 88,
+      "qualified": true,
+      "retained": 184,
+      "source": "ali",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1421,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 177,
+      "source": "ali",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1619,
+      "first_30": 1,
+      "qualified": true,
+      "retained": 202,
+      "source": "ali",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1556,
+      "first_30": 37,
+      "qualified": true,
+      "retained": 194,
+      "source": "ali",
+      "source_day": 57,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1121,
+      "first_30": 63,
+      "qualified": true,
+      "retained": 140,
+      "source": "ali",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1129,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 141,
+      "source": "ali",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 891,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 111,
+      "source": "ali",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 512,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 64,
+      "source": "ali",
+      "source_day": 58,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1192,
+      "first_30": 35,
+      "qualified": true,
+      "retained": 149,
+      "source": "ali",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 835,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1094,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 136,
+      "source": "ali",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 766,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 95,
+      "source": "ali",
+      "source_day": 59,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1067,
+      "first_30": 52,
+      "qualified": true,
+      "retained": 133,
+      "source": "ali",
+      "source_day": 60,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1348,
+      "first_30": 46,
+      "qualified": true,
+      "retained": 168,
+      "source": "ali",
+      "source_day": 60,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1628,
+      "first_30": 61,
+      "qualified": true,
+      "retained": 203,
+      "source": "ali",
+      "source_day": 60,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1364,
+      "first_30": 36,
+      "qualified": true,
+      "retained": 170,
+      "source": "ali",
+      "source_day": 60,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1252,
+      "first_30": 65,
+      "qualified": true,
+      "retained": 156,
+      "source": "ali",
+      "source_day": 61,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1465,
+      "first_30": 33,
+      "qualified": true,
+      "retained": 183,
+      "source": "ali",
+      "source_day": 61,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1042,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 130,
+      "source": "ali",
+      "source_day": 61,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1687,
+      "first_30": 28,
+      "qualified": true,
+      "retained": 210,
+      "source": "ali",
+      "source_day": 61,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1218,
+      "first_30": 64,
+      "qualified": true,
+      "retained": 152,
+      "source": "ali",
+      "source_day": 62,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1130,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 141,
+      "source": "ali",
+      "source_day": 62,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1657,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 207,
+      "source": "ali",
+      "source_day": 62,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1319,
+      "first_30": 16,
+      "qualified": true,
+      "retained": 164,
+      "source": "ali",
+      "source_day": 62,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 932,
+      "first_30": 43,
+      "qualified": true,
+      "retained": 116,
+      "source": "ali",
+      "source_day": 63,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1436,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 179,
+      "source": "ali",
+      "source_day": 63,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1181,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 147,
+      "source": "ali",
+      "source_day": 63,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1153,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 63,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1300,
+      "first_30": 63,
+      "qualified": true,
+      "retained": 162,
+      "source": "ali",
+      "source_day": 64,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1439,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 179,
+      "source": "ali",
+      "source_day": 64,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 891,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 111,
+      "source": "ali",
+      "source_day": 64,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 709,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 88,
+      "source": "ali",
+      "source_day": 64,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 837,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 104,
+      "source": "ali",
+      "source_day": 65,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1748,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 218,
+      "source": "ali",
+      "source_day": 65,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 586,
+      "first_30": 7,
+      "qualified": true,
+      "retained": 73,
+      "source": "ali",
+      "source_day": 65,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 585,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 73,
+      "source": "ali",
+      "source_day": 65,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1299,
+      "first_30": 24,
+      "qualified": true,
+      "retained": 162,
+      "source": "ali",
+      "source_day": 66,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1795,
+      "first_30": 10,
+      "qualified": true,
+      "retained": 224,
+      "source": "ali",
+      "source_day": 66,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 773,
+      "first_30": 17,
+      "qualified": true,
+      "retained": 96,
+      "source": "ali",
+      "source_day": 66,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 770,
+      "first_30": 9,
+      "qualified": true,
+      "retained": 96,
+      "source": "ali",
+      "source_day": 66,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1255,
+      "first_30": 31,
+      "qualified": true,
+      "retained": 156,
+      "source": "ali",
+      "source_day": 67,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1612,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 201,
+      "source": "ali",
+      "source_day": 67,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1159,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 144,
+      "source": "ali",
+      "source_day": 67,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1120,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 140,
+      "source": "ali",
+      "source_day": 67,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1393,
+      "first_30": 56,
+      "qualified": true,
+      "retained": 174,
+      "source": "ali",
+      "source_day": 68,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1513,
+      "first_30": 3,
+      "qualified": true,
+      "retained": 189,
+      "source": "ali",
+      "source_day": 68,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1012,
+      "first_30": 19,
+      "qualified": true,
+      "retained": 126,
+      "source": "ali",
+      "source_day": 68,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1076,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 134,
+      "source": "ali",
+      "source_day": 68,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1197,
+      "first_30": 66,
+      "qualified": true,
+      "retained": 149,
+      "source": "ali",
+      "source_day": 69,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1458,
+      "first_30": 14,
+      "qualified": true,
+      "retained": 182,
+      "source": "ali",
+      "source_day": 69,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1073,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 134,
+      "source": "ali",
+      "source_day": 69,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1576,
+      "first_30": 11,
+      "qualified": true,
+      "retained": 197,
+      "source": "ali",
+      "source_day": 69,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1213,
+      "first_30": 66,
+      "qualified": true,
+      "retained": 151,
+      "source": "ali",
+      "source_day": 70,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1526,
+      "first_30": 30,
+      "qualified": true,
+      "retained": 190,
+      "source": "ali",
+      "source_day": 70,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1863,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 232,
+      "source": "ali",
+      "source_day": 70,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1440,
+      "first_30": 18,
+      "qualified": true,
+      "retained": 180,
+      "source": "ali",
+      "source_day": 70,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1160,
+      "first_30": 48,
+      "qualified": true,
+      "retained": 145,
+      "source": "ali",
+      "source_day": 71,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1538,
+      "first_30": 21,
+      "qualified": true,
+      "retained": 192,
+      "source": "ali",
+      "source_day": 71,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1205,
+      "first_30": 26,
+      "qualified": true,
+      "retained": 150,
+      "source": "ali",
+      "source_day": 71,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 1213,
+      "first_30": 13,
+      "qualified": true,
+      "retained": 151,
+      "source": "ali",
+      "source_day": 71,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1570,
+      "first_30": 15,
+      "qualified": true,
+      "retained": 196,
+      "source": "ali",
+      "source_day": 72,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1549,
+      "first_30": 27,
+      "qualified": true,
+      "retained": 193,
+      "source": "ali",
+      "source_day": 72,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 874,
+      "first_30": 8,
+      "qualified": true,
+      "retained": 109,
+      "source": "ali",
+      "source_day": 72,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 777,
+      "first_30": 12,
+      "qualified": true,
+      "retained": 97,
+      "source": "ali",
+      "source_day": 72,
+      "split": "formal",
+      "start_hour": 17
+    },
+    {
+      "eligible_before_sampling": 1453,
+      "first_30": 62,
+      "qualified": true,
+      "retained": 181,
+      "source": "ali",
+      "source_day": 73,
+      "split": "formal",
+      "start_hour": 0
+    },
+    {
+      "eligible_before_sampling": 1548,
+      "first_30": 6,
+      "qualified": true,
+      "retained": 193,
+      "source": "ali",
+      "source_day": 73,
+      "split": "formal",
+      "start_hour": 6
+    },
+    {
+      "eligible_before_sampling": 1639,
+      "first_30": 23,
+      "qualified": true,
+      "retained": 204,
+      "source": "ali",
+      "source_day": 73,
+      "split": "formal",
+      "start_hour": 12
+    },
+    {
+      "eligible_before_sampling": 767,
+      "first_30": 34,
+      "qualified": true,
+      "retained": 95,
+      "source": "ali",
+      "source_day": 73,
+      "split": "formal",
+      "start_hour": 17
+    }
+  ]
+}
