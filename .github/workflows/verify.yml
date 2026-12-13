@@ -7,7 +7,7 @@ jobs:
     runs-on: windows-latest
     defaults:
       run:
-        working-directory: 实验工程
+        working-directory: 瀹為獙宸ョ▼
     env:
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
@@ -22,6 +22,6 @@ jobs:
         run: |
           foreach ($study in @('duration-pairs','duration-headroom','duration-tracking')) {
             $archive = "reports/figures/$study"
-            python -B verify_g0.py $archive $archive
+            python -B verify_g0.py $archive "reports/figures/g0-baseline/$study"
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }

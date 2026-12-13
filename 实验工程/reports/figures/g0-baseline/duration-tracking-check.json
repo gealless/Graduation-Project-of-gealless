@@ -1,0 +1,14 @@
+{
+  "study": "duration-tracking",
+  "run_id": "20261213-184231-042559-deferred-control",
+  "cases": 18,
+  "absolute_tolerance": 1e-07,
+  "protocol_differences": [],
+  "summary_differences": [],
+  "source_hash_differences": {},
+  "replay_timing_max_of_case_p95_s": {
+    "candidate_p95_s": 0.0544274300000495,
+    "solve_p95_s": 0.0189833749999849
+  },
+  "passed": true
+}
