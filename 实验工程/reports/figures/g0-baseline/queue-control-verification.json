@@ -1,0 +1,10 @@
+{
+  "cases": 26,
+  "stations_minutes": 23400,
+  "arrivals_by_window": {
+    "ordinary": 628,
+    "congested": 867
+  },
+  "forced_timeout_confirmed": true,
+  "failure_log_rows": 1016
+}
