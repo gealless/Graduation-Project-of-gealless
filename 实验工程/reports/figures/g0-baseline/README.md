@@ -41,3 +41,5 @@ python -B verify_g0.py reports/figures/duration-tracking <跟踪运行目录>
 | 响应时长 | 18 | 20261213-183946-167522-deferred-control | [校验](duration-pairs-check.json) |
 | 固定功率预留 | 6 | 20261213-184258-886004-deferred-control | [校验](duration-headroom-check.json) |
 | 储能跟踪 | 18 | 20261213-184231-042559-deferred-control | [校验](duration-tracking-check.json) |
+
+G1 已验证历史 BurstGPT 子样本可以从官方固定版本重建。取前 151,862 行（含表头），统一成 CRLF 行尾并保留末尾换行，所得 SHA-256 为 3e77428f07b25f11604c4f90b3cbed53c1803d9f347ebbd257d2ab2145e43d53。官方版本见 G1 来源清单。
