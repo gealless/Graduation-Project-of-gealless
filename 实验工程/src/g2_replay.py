@@ -9,12 +9,28 @@ from src.g2_planner import Job, Plan, Start, State, capacity_ok, check, fixed_pl
 from src.queue_control import AMBIENT, BAT_MAX, ETA, SOC_MIN, fallback, solve
 
 
+def response_profile(duration, cap, observation, recovery, segments=None):
+    """Construct a minute schedule and the shared recovery deadline."""
+    if segments is None:
+        segments = [(0, duration)] if duration else []
+    mask = np.zeros(observation, dtype=bool)
+    stop = 0
+    for start, end in segments:
+        if not isinstance(start, int) or not isinstance(end, int) or not stop <= start < end <= observation:
+            raise ValueError("response segments must be ordered, disjoint, and within observation")
+        mask[start:end] = True
+        stop = end
+    return mask, np.where(mask, cap, 1.9), min(observation, stop+recovery) if stop else observation
+
+
 def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, tracking="lag",
-           observation=390, recovery=240, capacity=(2,2,2), force_timeout=None):
+           observation=390, recovery=240, capacity=(2,2,2), force_timeout=None, segments=None,
+           initial_temp=24., initial_soc=1.2, ambient_error=0., margin=2.,
+           deferral=True, repair_enabled=True, headroom=True):
     """Keep realized durations in the event engine and expose only forecasts to planners."""
     groups, classes = estimates
     end = observation * 60
-    terminal_minute = min(observation, duration+recovery) if duration else observation
+    response_mask, command, terminal_minute = response_profile(duration, cap, observation, recovery, segments)
     by_id = {t.task_id: t for t in tasks}
     if len(by_id) != len(tasks):
         raise ValueError("duplicate task ID")
@@ -23,7 +39,7 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
     heapq.heapify(events)
     running, waiting, records = {}, {}, {}
     capacity = tuple(capacity)
-    temp, soc = np.full(len(capacity),24.), np.full(len(capacity),1.2)
+    temp, soc = np.full(len(capacity),initial_temp), np.full(len(capacity),initial_soc)
     idle = np.asarray(capacity)*IDLE_GPU_KW
     accrued = np.zeros(len(capacity))
     previous_error = np.zeros(len(capacity))
@@ -61,18 +77,18 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
         if tick and actions is not None:
             load = idle + accrued
             previous_error = load - minute_prediction
-            responding = minute <= duration
+            responding = bool(response_mask[minute-1])
             for site, (cool, charge, discharge) in enumerate(actions):
                 if responding and tracking == "ideal":
                     discharge = max(discharge, load[site] + cool + charge - cap)
                 discharge = min(discharge, BAT_MAX, max(0., (soc[site]-SOC_MIN)*60*ETA),
                                 load[site]+cool+charge)
                 grid = load[site]+cool+charge-discharge
-                temp[site] = .98*temp[site]+.02*AMBIENT+.05*load[site]-.12*cool
+                temp[site] = .98*temp[site]+.02*(AMBIENT+(ambient_error if 10 <= minute-1 < 40 else 0.))+.05*load[site]-.12*cool
                 soc[site] += (ETA*charge-discharge/ETA)/60
                 controls.append(dict(minute=minute-1,site=site,it_kw=load[site],cooling_kw=cool,
                                      charge_kw=charge,discharge_kw=discharge,grid_kw=grid,
-                                     temperature_c=temp[site],soc_kwh=soc[site],responding=responding))
+                                     temperature_c=temp[site],soc_kwh=soc[site],responding=responding,cap_kw=float(command[minute-1])))
             accrued.fill(0.)
             if minute == terminal_minute:
                 terminal = (temp.copy(), soc.copy())
@@ -92,9 +108,8 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
         start_clock = perf_counter()
         deadline = start_clock + 1.
         cutoff = terminal_minute if minute < terminal_minute else observation
-        horizon = np.arange(minute,cutoff)
-        response = horizon < duration
-        caps = np.where(response,cap,1.9)
+        response = response_mask[minute:cutoff]
+        caps = command[minute:cutoff]
 
         def estimate(task):
             return groups.get(task.group,classes[task.batch])[1]
@@ -103,9 +118,10 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
                      for s in running.values())
         correction = previous_error if tracking == "lag" else np.zeros(len(capacity))
         state = State(now,capacity,temp.copy(),soc.copy(),live,accrued.copy(),
-                      None if tick else actions,caps,response,restore=restore and duration>0 and minute<terminal_minute)
+                      None if tick else actions,caps,response,margin=margin, restore=restore and bool(response_mask.any()) and minute<terminal_minute)
         # Facility forecast error affects the first uncommitted minute only.
-        state.settled_it += correction if tick else 0.
+        reserve = .05 if headroom and tick and response[0] else 0.
+        state.settled_it += correction + reserve if tick else 0.
         jobs = [Job(key,task.gpus,estimate(task),records[key]["deadline_s"],
                     records[key]["accept_s"] is not None)
                 for key,task in waiting.items() if task.batch]
@@ -141,12 +157,21 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
             if not any(s.key == task.task_id for s in inference_starts):
                 waiting.pop(task.task_id,None)
 
+        if not deferral:
+            jobs = [j for j in jobs if j.required or records[j.key]["arrival_s"] == now]
+        backup = inference_witness
+        if method == "joint_mpc" and backup is None and prior and perf_counter() < deadline - .30:
+            required = [j for j in jobs if j.required]
+            required_ids = {j.key for j in required}
+            backup = fixed_plan(state,required,
+                                [s for s in prior if s.key in required_ids and s.begin >= now],
+                                min(deadline - .25, perf_counter() + .12))
         if method == "joint_mpc":
             timing["phase_begin"] = perf_counter()
             plan = joint_mpc(state,jobs,deadline,timing)
         elif method == "plan_repair":
             t = perf_counter()
-            plan = repair(state,jobs,prior,deadline)
+            plan = repair(state,jobs,prior,deadline, reuse=repair_enabled)
             timing["solve_s"] += perf_counter()-t
         elif method == "g0_candidate":
             # Use the G0 EDF calendar and permit its original candidate allowance.
@@ -171,8 +196,8 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
             # Local scheduling is independent of facility feasibility.
             plan = Plan(tuple(proposed),None,())
 
-        if optimization and plan is None and inference_witness is not None:
-            plan = inference_witness
+        if optimization and (plan is None or perf_counter() >= deadline):
+            plan = backup
         if optimization and plan is None:
             required_ids = {j.key for j in jobs if j.required}
             retained = tuple(s for s in prior if s.begin >= now and s.key in required_ids)
@@ -183,6 +208,8 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
         starts = list(inference_starts)
         if plan is not None:
             for s in plan.starts:
+                if not deferral and s.begin > now and records[s.key]["accept_s"] is None:
+                    continue
                 if records[s.key]["accept_s"] is None:
                     records[s.key]["accept_s"] = now
                 if s.begin == now:
@@ -190,7 +217,7 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
 
         if tick:
             estimated_load = load_profile(state,tuple(plan.starts) if plan else ())
-            minute_prediction = estimated_load[:,0] - correction
+            minute_prediction = estimated_load[:,0] - state.settled_it
             if plan is not None and plan.actions is not None:
                 actions = plan.actions[:,:,0].copy()
             else:
@@ -215,7 +242,7 @@ def replay(tasks, estimates, method, duration=60, cap=.85, restore=True, trackin
             record.update(start_s=now,site=s.site,slots=s.slots)
             heapq.heappush(events,(now+task.observed_s,0,s.key))
         if plan is not None:
-            plan.starts = tuple(s for s in plan.starts if s.begin > now)
+            plan.starts = tuple(s for s in plan.starts if s.begin > now and records[s.key]["accept_s"] is not None)
         decisions.append(dict(time_s=now,elapsed_s=perf_counter()-start_clock,
                               build_s=timing["build_s"],solve_s=timing["solve_s"],check_s=timing["check_s"],
                               solver_status=timing["solver_status"],fallback=plan is None,

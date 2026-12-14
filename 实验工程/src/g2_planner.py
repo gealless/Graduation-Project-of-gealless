@@ -167,9 +167,9 @@ def fixed_plan(state, jobs, starts, deadline):
     return result if check(state, jobs, result) else None
 
 
-def repair(state, jobs, prior, deadline):
+def repair(state, jobs, prior, deadline, *, reuse=True):
     ordered = sorted(jobs, key=lambda j: (not j.required, j.deadline, j.key))
-    cached = {s.key: s for s in prior}
+    cached = {s.key: s for s in prior} if reuse else {}
     best = fixed_plan(state, [j for j in ordered if j.required],
                       [cached[j.key] for j in ordered if j.required and j.key in cached], deadline)
     for attempt in range(3):
@@ -195,7 +195,19 @@ def repair(state, jobs, prior, deadline):
 
 
 def joint_mpc(state, jobs, deadline, timing):
-    choices = [start for job in jobs for start in options(job, state)]
+    if not jobs:
+        started = perf_counter()
+        result = fixed_plan(state, (), (), deadline - .05)
+        timing["solve_s"] += perf_counter() - started
+        timing["solver_status"] = "facility_lp" if result else "facility_no_plan"
+        return result
+    choices = []
+    for job in jobs:
+        if perf_counter() >= deadline - .15:
+            timing["build_s"] += perf_counter() - timing["phase_begin"]
+            timing["solver_status"] = "build_budget"
+            return None
+        choices.extend(options(job, state))
     n, sites, m = len(state.caps), len(state.capacity), len(choices)
     size = m + sites*(5*n + 1)
     lb, ub, cost = np.zeros(size), np.full(size, np.inf), np.zeros(size)
@@ -222,6 +234,10 @@ def joint_mpc(state, jobs, deadline, timing):
     base = load_profile(state, ())
     controls = []
     for site in range(sites):
+        if perf_counter() >= deadline - .15:
+            timing["build_s"] += perf_counter() - timing["phase_begin"]
+            timing["solver_status"] = "build_budget"
+            return None
         shift = m + site*(5*n+1)
         c, ch, dis, temp, soc = np.arange(shift, shift+5*n).reshape(5, n)
         peak = shift+5*n
@@ -286,7 +302,7 @@ def joint_mpc(state, jobs, deadline, timing):
     matrix = sparse.coo_matrix((values,(rows,cols)), shape=(len(lower),size)).tocsc()
     started = perf_counter()
     timing["build_s"] += started - timing["phase_begin"]
-    remaining = deadline - started
+    remaining = deadline - started - .15
     if remaining <= 0:
         timing["solver_status"] = "build_budget"
         return None
