@@ -25,7 +25,7 @@ def load(package, event):
                  int(row["images"]), row["workload_class"] == "batch", row["task_id"]) for row in rows]
 
 
-def summarize(rows, controls, decisions, terminal, duration, cap):
+def summarize(rows, controls, decisions, terminal, duration, cap, *, terminal_minute=None, last_response=None):
     result = dict(arrivals=len(rows))
     for name in ("inference", "batch"):
         subset = [r for r in rows if r["batch"] == (name == "batch")]
@@ -34,14 +34,15 @@ def summarize(rows, controls, decisions, terminal, duration, cap):
     result["rejected"] = sum(r["accept_s"] is None for r in rows)
     result["accepted_violations"] = sum(r["accept_s"] is not None and
         (r["finish_s"] is None or r["finish_s"] > r["deadline_s"]) for r in rows)
-    cutoff = (duration+240)*60 if duration else 390*60
+    cutoff = 60*(terminal_minute if terminal_minute is not None else (duration+240 if duration else 390))
+    recovery_start = duration if last_response is None else last_response
     result["due_recovery_violations"] = sum(r["accept_s"] is not None and r["accept_s"] <= cutoff
         and r["deadline_s"] <= cutoff and (r["finish_s"] is None or r["finish_s"] > r["deadline_s"])
         for r in rows)
     result["shortfall_wh"] = sum(max(0.,r["grid_kw"]-cap)*1000/60 for r in controls if r["responding"])
     result["max_response_gap_kw"] = max((max(0.,r["grid_kw"]-cap) for r in controls if r["responding"]), default=0.)
     result["recovery_peak_kw"] = max((sum(r["grid_kw"] for r in controls[i:i+3])
-        for i in range(duration*3,(duration+240)*3,3)),default=0.) if duration else 0.
+        for i in range(recovery_start*3,cutoff//60*3,3)),default=0.) if duration else 0.
     result["temperature_max_c"] = max(r["temperature_c"] for r in controls)
     result["soc_min_kwh"] = min(r["soc_kwh"] for r in controls)
     result["grid_min_kw"] = min(r["grid_kw"] for r in controls)
@@ -52,7 +53,9 @@ def summarize(rows, controls, decisions, terminal, duration, cap):
     elapsed = np.array([d["elapsed_s"] for d in decisions])
     result.update(p50_s=float(np.quantile(elapsed,.5)),p95_s=float(np.quantile(elapsed,.95)),
                   max_s=float(max(elapsed)),over_budget=int(sum(elapsed>1.)),
-                  decisions=len(decisions))
+                  decisions=len(decisions), build_s=sum(d["build_s"] for d in decisions),
+                  solve_s=sum(d["solve_s"] for d in decisions), check_s=sum(d["check_s"] for d in decisions),
+                  solver_timeouts=sum(d["solver_status"]=="1" for d in decisions))
     return result
 
 
